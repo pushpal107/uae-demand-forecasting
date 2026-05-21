@@ -1,0 +1,14 @@
+From_Table,From_Key,Relationship,To_Table,To_Key,Usage
+Vehicle_Master,Vehicle_ID,1 to many,Sales_2025,Vehicle_ID,Actual demand history by model/variant
+Vehicle_Master,Vehicle_ID,1 to many,Inventory_2025,Vehicle_ID,Stock availability and shortage risk
+Vehicle_Master,Vehicle_ID,1 to many,Leads_2025,Vehicle_ID,Demand signals before sales
+Vehicle_Master,Vehicle_ID,1 to many,Web_Engagement_2025,Vehicle_ID,Digital interest signal
+Vehicle_Master,Vehicle_ID,1 to many,Promotions_2025,Vehicle_ID,Campaign impact by model
+Dealer_Master,Dealer_ID,1 to many,Sales_2025,Dealer_ID,Location and showroom sales trend
+Dealer_Master,Dealer_ID,1 to many,Inventory_2025,Dealer_ID,Dealer-wise stock
+Dealer_Master,Dealer_ID,1 to many,Leads_2025,Dealer_ID,Dealer-wise enquiry pipeline
+Customer_Master,Customer_ID,1 to many,Sales_2025,Customer_ID,Customer segment and purchase behavior
+Customer_Master,Customer_ID,1 to many,Leads_2025,Customer_ID,Lead conversion by customer profile
+Calendar/Month,Month,1 to many,Fuel_Prices_2025,Month,Fuel-price based demand shift
+Calendar/Month,Month,1 to many,Weather_2025,Month,Weather impact on showroom and digital activity
+Forecast_2026,Vehicle_ID + Emirate + Month,Output,Dashboard,KPIs,Forecast output for business action

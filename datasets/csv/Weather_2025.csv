@@ -1,0 +1,85 @@
+Weather_ID,Month,Emirate,Avg_Temperature_C,Max_Temperature_C,Humidity_%,Rainfall_mm,Sandstorm_Flag,Weather_Condition
+WTH0001,45658,Dubai,21.4,27.5,54,0,No,Pleasant
+WTH0002,45658,Abu Dhabi,20.7,25.8,43,0,Yes,Pleasant
+WTH0003,45658,Sharjah,22.8,28.8,64,0,No,Pleasant
+WTH0004,45658,Ajman,21.8,26.7,54,2,No,Pleasant
+WTH0005,45658,Ras Al Khaimah,23.5,29.2,54,0,No,Pleasant
+WTH0006,45658,Fujairah,22.5,27.9,44,0,No,Pleasant
+WTH0007,45658,Umm Al Quwain,20.8,27.4,67,0,No,Pleasant
+WTH0008,45689,Dubai,22.6,28.6,45,0,No,Pleasant
+WTH0009,45689,Abu Dhabi,24.5,31.0,50,0,No,Pleasant
+WTH0010,45689,Sharjah,23.1,27.8,65,0,No,Pleasant
+WTH0011,45689,Ajman,24.0,29.3,42,1,No,Pleasant
+WTH0012,45689,Ras Al Khaimah,24.3,28.4,61,0,No,Pleasant
+WTH0013,45689,Fujairah,24.7,31.6,42,0,No,Pleasant
+WTH0014,45689,Umm Al Quwain,24.7,29.7,73,2,Yes,Pleasant
+WTH0015,45717,Dubai,26.9,33.6,75,0,No,Pleasant
+WTH0016,45717,Abu Dhabi,29.2,35.1,67,1,No,Pleasant
+WTH0017,45717,Sharjah,28.7,34.5,44,5,No,Pleasant
+WTH0018,45717,Ajman,27.4,32.2,64,0,No,Pleasant
+WTH0019,45717,Ras Al Khaimah,28.1,32.8,56,0,No,Pleasant
+WTH0020,45717,Fujairah,29.3,34.7,65,1,No,Pleasant
+WTH0021,45717,Umm Al Quwain,27.1,34.1,71,0,No,Pleasant
+WTH0022,45748,Dubai,31.2,36.7,68,0,No,Pleasant
+WTH0023,45748,Abu Dhabi,31.4,36.7,57,0,No,Pleasant
+WTH0024,45748,Sharjah,32.5,36.5,73,0,No,Pleasant
+WTH0025,45748,Ajman,31.6,37.0,58,0,No,Pleasant
+WTH0026,45748,Ras Al Khaimah,32.7,37.7,62,0,No,Pleasant
+WTH0027,45748,Fujairah,32.2,37.3,72,0,No,Pleasant
+WTH0028,45748,Umm Al Quwain,31.9,36.7,46,0,No,Pleasant
+WTH0029,45778,Dubai,35.3,41.9,42,0,No,Hot
+WTH0030,45778,Abu Dhabi,35.3,41.7,56,0,No,Hot
+WTH0031,45778,Sharjah,36.3,41.0,47,0,No,Hot
+WTH0032,45778,Ajman,37.0,43.5,74,0,Yes,Hot
+WTH0033,45778,Ras Al Khaimah,36.6,41.7,54,0,No,Hot
+WTH0034,45778,Fujairah,35.2,41.3,75,0,No,Hot
+WTH0035,45778,Umm Al Quwain,36.8,42.2,67,0,No,Hot
+WTH0036,45809,Dubai,40.4,47.0,56,0,No,Extreme Heat
+WTH0037,45809,Abu Dhabi,37.6,43.2,66,0,No,Hot
+WTH0038,45809,Sharjah,38.5,44.7,73,0,No,Hot
+WTH0039,45809,Ajman,39.3,46.0,52,0,No,Extreme Heat
+WTH0040,45809,Ras Al Khaimah,38.1,44.4,40,0,No,Hot
+WTH0041,45809,Fujairah,38.6,45.4,66,0,No,Hot
+WTH0042,45809,Umm Al Quwain,38.8,45.6,45,0,No,Hot
+WTH0043,45839,Dubai,42.6,48.1,42,0,No,Extreme Heat
+WTH0044,45839,Abu Dhabi,42.9,49.7,68,0,No,Extreme Heat
+WTH0045,45839,Sharjah,42.9,48.6,62,0,No,Extreme Heat
+WTH0046,45839,Ajman,42.9,47.8,62,0,No,Extreme Heat
+WTH0047,45839,Ras Al Khaimah,42.3,47.4,51,0,No,Extreme Heat
+WTH0048,45839,Fujairah,42.2,47.1,40,0,No,Extreme Heat
+WTH0049,45839,Umm Al Quwain,41.3,47.0,46,0,No,Extreme Heat
+WTH0050,45870,Dubai,41.2,45.5,42,0,No,Extreme Heat
+WTH0051,45870,Abu Dhabi,42.2,47.3,73,0,No,Extreme Heat
+WTH0052,45870,Sharjah,41.3,46.1,64,0,No,Extreme Heat
+WTH0053,45870,Ajman,42.3,48.8,64,0,No,Extreme Heat
+WTH0054,45870,Ras Al Khaimah,41.0,45.8,71,0,No,Extreme Heat
+WTH0055,45870,Fujairah,41.5,47.8,47,0,Yes,Extreme Heat
+WTH0056,45870,Umm Al Quwain,40.7,45.3,48,0,No,Extreme Heat
+WTH0057,45901,Dubai,37.0,41.9,53,0,No,Hot
+WTH0058,45901,Abu Dhabi,36.6,43.4,61,0,No,Hot
+WTH0059,45901,Sharjah,38.7,44.6,71,0,No,Hot
+WTH0060,45901,Ajman,37.7,44.3,61,0,No,Hot
+WTH0061,45901,Ras Al Khaimah,37.7,42.8,53,0,No,Hot
+WTH0062,45901,Fujairah,38.8,43.5,49,0,No,Hot
+WTH0063,45901,Umm Al Quwain,36.8,42.9,50,0,No,Hot
+WTH0064,45931,Dubai,34.2,38.4,57,0,No,Hot
+WTH0065,45931,Abu Dhabi,34.2,39.8,59,0,No,Hot
+WTH0066,45931,Sharjah,34.6,38.9,62,0,No,Hot
+WTH0067,45931,Ajman,34.3,39.8,50,0,No,Hot
+WTH0068,45931,Ras Al Khaimah,33.8,38.2,74,0,No,Hot
+WTH0069,45931,Fujairah,32.7,37.1,54,0,No,Pleasant
+WTH0070,45931,Umm Al Quwain,32.6,38.4,40,0,No,Pleasant
+WTH0071,45962,Dubai,28.1,34.2,72,0,No,Pleasant
+WTH0072,45962,Abu Dhabi,29.6,34.4,71,5,No,Pleasant
+WTH0073,45962,Sharjah,27.9,32.5,71,0,No,Pleasant
+WTH0074,45962,Ajman,29.7,35.9,46,0,No,Pleasant
+WTH0075,45962,Ras Al Khaimah,29.2,36.0,68,0,No,Pleasant
+WTH0076,45962,Fujairah,27.7,32.5,68,0,No,Pleasant
+WTH0077,45962,Umm Al Quwain,27.9,32.5,60,1,No,Pleasant
+WTH0078,45992,Dubai,24.1,29.9,65,0,No,Pleasant
+WTH0079,45992,Abu Dhabi,25.2,30.7,65,5,No,Pleasant
+WTH0080,45992,Sharjah,24.1,29.8,50,1,No,Pleasant
+WTH0081,45992,Ajman,24.6,31.0,57,0,No,Pleasant
+WTH0082,45992,Ras Al Khaimah,23.8,29.9,42,2,No,Pleasant
+WTH0083,45992,Fujairah,25.2,30.2,75,2,No,Pleasant
+WTH0084,45992,Umm Al Quwain,24.2,29.0,53,0,No,Pleasant

@@ -1,0 +1,13 @@
+Fuel_Price_ID,Month,Super_98_AED_Litre,Special_95_AED_Litre,Diesel_AED_Litre,Fuel_Price_Trend,MoM_Change_%
+FUEL001,45658,2.65,2.54,2.66,Stable,0.0
+FUEL002,45689,2.76,2.65,2.77,Increasing,4.15
+FUEL003,45717,2.79,2.68,2.78,Increasing,1.09
+FUEL004,45748,2.76,2.65,2.74,Decreasing,-1.08
+FUEL005,45778,2.75,2.64,2.78,Decreasing,-0.36
+FUEL006,45809,2.67,2.56,2.74,Decreasing,-2.91
+FUEL007,45839,2.58,2.47,2.62,Decreasing,-3.37
+FUEL008,45870,2.52,2.41,2.56,Decreasing,-2.33
+FUEL009,45901,2.56,2.45,2.59,Increasing,1.59
+FUEL010,45931,2.52,2.41,2.57,Decreasing,-1.56
+FUEL011,45962,2.58,2.47,2.56,Increasing,2.38
+FUEL012,45992,2.67,2.56,2.69,Increasing,3.49

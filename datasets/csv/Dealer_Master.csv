@@ -1,0 +1,13 @@
+Dealer_ID,Dealer_Name,Emirate,City_Area,Showroom_Type,Monthly_Capacity,Sales_Region,Opening_Date,Active_Status
+DLR001,Dubai Auto Motors,Dubai,Sheikh Zayed Road,Flagship,450,UAE North,43101,Active
+DLR002,Desert Drive Auto,Dubai,Al Quoz,Standard,280,UAE North,43497,Active
+DLR003,Abu Dhabi Premium Motors,Abu Dhabi,Mussafah,Flagship,420,UAE South,43891,Active
+DLR004,Capital Auto Hub,Abu Dhabi,Yas Island,Standard,260,UAE South,44287,Active
+DLR005,Sharjah Family Cars,Sharjah,Al Wahda,Standard,320,UAE North,44682,Active
+DLR006,Northern Emirates Auto,Ras Al Khaimah,Al Nakheel,Standard,180,UAE North,45078,Active
+DLR007,Ajman Value Motors,Ajman,Al Jurf,Standard,220,UAE North,43282,Active
+DLR008,Fujairah Commercial Vehicles,Fujairah,Industrial Area,Commercial,160,UAE East,43678,Active
+DLR009,UAQ Motor Point,Umm Al Quwain,King Faisal Road,Small,90,UAE North,44075,Active
+DLR010,Dubai EV & Hybrid Center,Dubai,Dubai Silicon Oasis,EV Specialist,240,UAE North,44470,Active
+DLR011,Abu Dhabi Fleet Center,Abu Dhabi,Khalifa City,Fleet,300,UAE South,44866,Active
+DLR012,Sharjah Used & New Auto,Sharjah,Industrial Area,Value,250,UAE North,45261,Active

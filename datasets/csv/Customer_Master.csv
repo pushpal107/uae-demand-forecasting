@@ -1,0 +1,501 @@
+Customer_ID,Customer_Type,Nationality_Group,Age_Group,Income_Band_AED,Emirate,Preferred_Vehicle_Type,Family_Size,Occupation_Type,Existing_Car_Owner,Purchase_Purpose,Finance_Eligibility
+CUS00001,Luxury Buyer,European Expat,35-44,<10000,Sharjah,Sedan,2,Tourism Operator,Yes,Corporate Fleet,Medium
+CUS00002,Individual,European Expat,35-44,10000-18000,Dubai,Commercial,6,Self Employed,No,Rental Fleet,Low
+CUS00003,Individual,Pakistani Expat,55+,25000-40000,Dubai,Sedan,5,Self Employed,No,Family,Low
+CUS00004,Individual,UAE National,25-34,>70000,Dubai,SUV,2,Tourism Operator,No,Business Operations,Low
+CUS00005,Individual,Pakistani Expat,55+,<10000,Sharjah,Sedan,6,Procurement Manager,Yes,Business Operations,Medium
+CUS00006,Corporate,Indian Expat,45-54,<10000,Abu Dhabi,SUV,6,Procurement Manager,No,Business Operations,Low
+CUS00007,Individual,Other Expat,55+,40000-70000,Dubai,Luxury,2,Private Employee,No,Family,High
+CUS00008,Luxury Buyer,Arab Expat,35-44,25000-40000,Fujairah,Commercial,1,Business Owner,No,Corporate Fleet,Low
+CUS00009,Individual,UAE National,45-54,<10000,Ras Al Khaimah,Commercial,7,Fleet Manager,Yes,Family,High
+CUS00010,Individual,Other Expat,55+,25000-40000,Abu Dhabi,SUV,2,Fleet Manager,Yes,Corporate Fleet,Medium
+CUS00011,Luxury Buyer,Arab Expat,45-54,<10000,Sharjah,Sedan,2,Private Employee,Yes,Corporate Fleet,Low
+CUS00012,Individual,UAE National,18-24,10000-18000,Dubai,SUV,1,Business Owner,No,Personal,High
+CUS00013,Individual,Indian Expat,55+,40000-70000,Sharjah,SUV,4,Private Employee,No,Rental Fleet,Low
+CUS00014,Individual,Filipino Expat,45-54,>70000,Sharjah,Sedan,1,Procurement Manager,Yes,Personal,Medium
+CUS00015,Corporate,Indian Expat,25-34,40000-70000,Ajman,SUV,4,Private Employee,No,Family,Medium
+CUS00016,Individual,Other Expat,55+,<10000,Ras Al Khaimah,SUV,1,Procurement Manager,Yes,Personal,Low
+CUS00017,Individual,Filipino Expat,18-24,10000-18000,Abu Dhabi,SUV,4,Business Owner,No,Corporate Fleet,Medium
+CUS00018,Individual,Other Expat,55+,>70000,Sharjah,Pickup,6,Self Employed,Yes,Family,Medium
+CUS00019,Individual,UAE National,35-44,<10000,Dubai,Pickup,1,Fleet Manager,No,Business Operations,High
+CUS00020,Individual,Indian Expat,18-24,40000-70000,Umm Al Quwain,SUV,1,Procurement Manager,Yes,Rental Fleet,Low
+CUS00021,Luxury Buyer,UAE National,55+,<10000,Abu Dhabi,Sedan,4,Procurement Manager,No,Corporate Fleet,Low
+CUS00022,Individual,Indian Expat,35-44,25000-40000,Dubai,SUV,3,Tourism Operator,Yes,Personal,Medium
+CUS00023,Individual,Arab Expat,25-34,40000-70000,Abu Dhabi,SUV,3,Private Employee,No,Personal,Low
+CUS00024,Individual,European Expat,35-44,40000-70000,Dubai,EV,7,Procurement Manager,Yes,Business Operations,Medium
+CUS00025,Luxury Buyer,Pakistani Expat,18-24,<10000,Dubai,EV,6,Fleet Manager,Yes,Corporate Fleet,Medium
+CUS00026,Individual,European Expat,35-44,40000-70000,Sharjah,SUV,4,Government Employee,Yes,Personal,High
+CUS00027,Individual,Other Expat,25-34,>70000,Dubai,SUV,3,Private Employee,No,Business Operations,High
+CUS00028,Individual,European Expat,25-34,40000-70000,Dubai,SUV,1,Tourism Operator,No,Business Operations,High
+CUS00029,Individual,Other Expat,18-24,18000-25000,Dubai,SUV,2,Procurement Manager,Yes,Personal,Medium
+CUS00030,Rental Company,Arab Expat,25-34,10000-18000,Ras Al Khaimah,Sedan,7,Private Employee,Yes,Rental Fleet,Low
+CUS00031,Individual,Filipino Expat,25-34,18000-25000,Fujairah,Pickup,2,Tourism Operator,Yes,Rental Fleet,Low
+CUS00032,Government Entity,Filipino Expat,35-44,18000-25000,Dubai,EV,7,Tourism Operator,Yes,Family,Low
+CUS00033,Individual,UAE National,35-44,18000-25000,Abu Dhabi,SUV,6,Fleet Manager,No,Business Operations,Medium
+CUS00034,Luxury Buyer,Indian Expat,55+,18000-25000,Dubai,Commercial,1,Business Owner,No,Corporate Fleet,High
+CUS00035,Rental Company,UAE National,45-54,40000-70000,Abu Dhabi,Commercial,2,Government Employee,Yes,Rental Fleet,Low
+CUS00036,Individual,European Expat,25-34,18000-25000,Ajman,Luxury,4,Business Owner,No,Business Operations,Medium
+CUS00037,Individual,Arab Expat,35-44,>70000,Dubai,EV,4,Government Employee,No,Corporate Fleet,High
+CUS00038,Individual,European Expat,25-34,40000-70000,Abu Dhabi,Commercial,5,Government Employee,No,Business Operations,Low
+CUS00039,Individual,Arab Expat,35-44,25000-40000,Dubai,Pickup,4,Self Employed,Yes,Business Operations,Medium
+CUS00040,Rental Company,European Expat,18-24,18000-25000,Fujairah,Pickup,5,Procurement Manager,No,Personal,Low
+CUS00041,Individual,UAE National,18-24,10000-18000,Dubai,SUV,4,Fleet Manager,Yes,Rental Fleet,Medium
+CUS00042,Taxi / Transport Operator,Filipino Expat,45-54,25000-40000,Sharjah,Pickup,2,Private Employee,Yes,Personal,Medium
+CUS00043,Individual,Filipino Expat,18-24,40000-70000,Ajman,Luxury,2,Tourism Operator,Yes,Rental Fleet,Low
+CUS00044,Rental Company,Arab Expat,35-44,25000-40000,Sharjah,Commercial,5,Tourism Operator,No,Business Operations,Medium
+CUS00045,Taxi / Transport Operator,Pakistani Expat,25-34,>70000,Sharjah,Sedan,3,Tourism Operator,No,Family,Medium
+CUS00046,Individual,Pakistani Expat,35-44,40000-70000,Sharjah,SUV,1,Private Employee,Yes,Family,Medium
+CUS00047,Individual,Filipino Expat,35-44,40000-70000,Sharjah,SUV,4,Self Employed,Yes,Family,Medium
+CUS00048,Individual,UAE National,55+,25000-40000,Ajman,Commercial,4,Business Owner,No,Corporate Fleet,Medium
+CUS00049,Government Entity,European Expat,55+,40000-70000,Fujairah,Sedan,2,Self Employed,Yes,Corporate Fleet,Medium
+CUS00050,Individual,Other Expat,45-54,>70000,Abu Dhabi,Luxury,2,Tourism Operator,No,Family,High
+CUS00051,Individual,European Expat,18-24,<10000,Fujairah,Luxury,6,Self Employed,Yes,Rental Fleet,Low
+CUS00052,Individual,Pakistani Expat,35-44,25000-40000,Abu Dhabi,SUV,3,Tourism Operator,No,Corporate Fleet,Low
+CUS00053,Individual,Pakistani Expat,25-34,>70000,Sharjah,SUV,1,Tourism Operator,Yes,Personal,Low
+CUS00054,Individual,Indian Expat,45-54,>70000,Dubai,SUV,1,Fleet Manager,Yes,Rental Fleet,High
+CUS00055,Individual,European Expat,18-24,10000-18000,Abu Dhabi,Luxury,3,Business Owner,Yes,Corporate Fleet,High
+CUS00056,Individual,European Expat,25-34,<10000,Fujairah,Sedan,5,Procurement Manager,Yes,Personal,High
+CUS00057,Corporate,UAE National,55+,<10000,Ras Al Khaimah,Luxury,3,Fleet Manager,No,Corporate Fleet,Low
+CUS00058,Individual,Other Expat,45-54,<10000,Abu Dhabi,EV,4,Government Employee,No,Family,Medium
+CUS00059,Individual,Arab Expat,55+,25000-40000,Abu Dhabi,Luxury,4,Self Employed,No,Corporate Fleet,Low
+CUS00060,Rental Company,Indian Expat,45-54,40000-70000,Dubai,EV,5,Procurement Manager,No,Corporate Fleet,Low
+CUS00061,Individual,Pakistani Expat,35-44,18000-25000,Abu Dhabi,Sedan,3,Fleet Manager,No,Business Operations,Low
+CUS00062,Individual,Filipino Expat,45-54,40000-70000,Dubai,SUV,7,Private Employee,No,Rental Fleet,Medium
+CUS00063,Rental Company,European Expat,25-34,18000-25000,Dubai,SUV,6,Fleet Manager,No,Rental Fleet,High
+CUS00064,Individual,Pakistani Expat,35-44,>70000,Abu Dhabi,Pickup,4,Government Employee,No,Corporate Fleet,Low
+CUS00065,Individual,Arab Expat,25-34,10000-18000,Dubai,SUV,2,Procurement Manager,No,Corporate Fleet,High
+CUS00066,Individual,UAE National,25-34,18000-25000,Ajman,Luxury,2,Government Employee,Yes,Corporate Fleet,Low
+CUS00067,Corporate,UAE National,55+,18000-25000,Dubai,SUV,6,Private Employee,No,Personal,Low
+CUS00068,Individual,Indian Expat,18-24,18000-25000,Abu Dhabi,Sedan,7,Self Employed,Yes,Personal,Medium
+CUS00069,Individual,Indian Expat,25-34,40000-70000,Sharjah,Luxury,3,Business Owner,Yes,Personal,High
+CUS00070,Corporate,Indian Expat,55+,25000-40000,Sharjah,Pickup,4,Self Employed,No,Business Operations,Medium
+CUS00071,Individual,European Expat,18-24,10000-18000,Sharjah,Luxury,6,Private Employee,No,Personal,Low
+CUS00072,Individual,Filipino Expat,45-54,>70000,Abu Dhabi,SUV,5,Self Employed,No,Personal,Low
+CUS00073,Individual,UAE National,25-34,18000-25000,Dubai,EV,7,Tourism Operator,Yes,Rental Fleet,Low
+CUS00074,Individual,Other Expat,25-34,<10000,Sharjah,EV,1,Private Employee,No,Business Operations,High
+CUS00075,Rental Company,Filipino Expat,35-44,>70000,Fujairah,Sedan,4,Government Employee,No,Rental Fleet,Low
+CUS00076,Individual,Arab Expat,35-44,<10000,Ras Al Khaimah,Pickup,1,Private Employee,Yes,Corporate Fleet,High
+CUS00077,Individual,European Expat,45-54,18000-25000,Ajman,Sedan,2,Fleet Manager,No,Rental Fleet,Low
+CUS00078,Individual,UAE National,25-34,18000-25000,Abu Dhabi,SUV,4,Procurement Manager,No,Corporate Fleet,High
+CUS00079,Luxury Buyer,Filipino Expat,18-24,18000-25000,Ajman,Sedan,3,Government Employee,Yes,Rental Fleet,High
+CUS00080,Rental Company,Filipino Expat,45-54,<10000,Dubai,EV,2,Fleet Manager,No,Business Operations,Medium
+CUS00081,Individual,Arab Expat,25-34,18000-25000,Ajman,SUV,4,Procurement Manager,No,Personal,Low
+CUS00082,Luxury Buyer,Indian Expat,35-44,40000-70000,Sharjah,SUV,1,Fleet Manager,No,Personal,Low
+CUS00083,Luxury Buyer,UAE National,25-34,25000-40000,Fujairah,Sedan,6,Government Employee,No,Rental Fleet,Medium
+CUS00084,Luxury Buyer,Filipino Expat,25-34,40000-70000,Dubai,Sedan,5,Procurement Manager,Yes,Personal,Medium
+CUS00085,Corporate,Other Expat,55+,18000-25000,Ras Al Khaimah,SUV,7,Business Owner,No,Corporate Fleet,High
+CUS00086,Individual,Filipino Expat,55+,25000-40000,Sharjah,EV,3,Government Employee,No,Rental Fleet,Medium
+CUS00087,Government Entity,Filipino Expat,25-34,25000-40000,Umm Al Quwain,SUV,1,Government Employee,No,Rental Fleet,Medium
+CUS00088,Luxury Buyer,Indian Expat,45-54,<10000,Ajman,Luxury,2,Fleet Manager,No,Personal,Medium
+CUS00089,Individual,Indian Expat,45-54,>70000,Fujairah,SUV,2,Business Owner,No,Corporate Fleet,Medium
+CUS00090,Individual,Pakistani Expat,55+,25000-40000,Abu Dhabi,SUV,3,Procurement Manager,No,Business Operations,Low
+CUS00091,Individual,Pakistani Expat,25-34,>70000,Dubai,Luxury,1,Self Employed,Yes,Personal,Medium
+CUS00092,Individual,Pakistani Expat,18-24,18000-25000,Dubai,SUV,3,Government Employee,No,Family,Low
+CUS00093,Individual,Indian Expat,25-34,<10000,Abu Dhabi,Pickup,5,Tourism Operator,No,Business Operations,High
+CUS00094,Individual,Filipino Expat,35-44,25000-40000,Fujairah,SUV,3,Procurement Manager,Yes,Rental Fleet,Medium
+CUS00095,Individual,Pakistani Expat,55+,18000-25000,Dubai,Sedan,6,Self Employed,No,Rental Fleet,Medium
+CUS00096,Individual,Indian Expat,45-54,40000-70000,Abu Dhabi,Sedan,3,Fleet Manager,No,Corporate Fleet,Low
+CUS00097,Luxury Buyer,Arab Expat,18-24,40000-70000,Sharjah,SUV,6,Self Employed,No,Family,High
+CUS00098,Rental Company,Pakistani Expat,25-34,>70000,Dubai,SUV,1,Procurement Manager,Yes,Corporate Fleet,Medium
+CUS00099,Individual,Pakistani Expat,35-44,>70000,Abu Dhabi,SUV,4,Private Employee,Yes,Family,High
+CUS00100,Government Entity,Pakistani Expat,25-34,18000-25000,Abu Dhabi,Sedan,7,Self Employed,No,Corporate Fleet,Low
+CUS00101,Individual,Indian Expat,45-54,40000-70000,Dubai,Pickup,3,Business Owner,No,Personal,Medium
+CUS00102,Individual,European Expat,35-44,40000-70000,Abu Dhabi,Luxury,4,Tourism Operator,No,Personal,High
+CUS00103,Individual,Arab Expat,35-44,40000-70000,Dubai,EV,2,Procurement Manager,Yes,Rental Fleet,High
+CUS00104,Individual,UAE National,35-44,25000-40000,Abu Dhabi,SUV,1,Business Owner,Yes,Business Operations,Low
+CUS00105,Individual,European Expat,55+,25000-40000,Abu Dhabi,Commercial,5,Procurement Manager,Yes,Rental Fleet,High
+CUS00106,Individual,Pakistani Expat,18-24,>70000,Abu Dhabi,Sedan,3,Private Employee,No,Rental Fleet,Low
+CUS00107,Government Entity,Arab Expat,35-44,<10000,Dubai,Luxury,4,Government Employee,Yes,Personal,Medium
+CUS00108,Individual,UAE National,18-24,18000-25000,Dubai,Luxury,2,Private Employee,Yes,Personal,High
+CUS00109,Individual,Pakistani Expat,25-34,40000-70000,Dubai,EV,1,Government Employee,Yes,Family,High
+CUS00110,Individual,UAE National,25-34,<10000,Dubai,Luxury,3,Tourism Operator,Yes,Business Operations,Medium
+CUS00111,Individual,Filipino Expat,55+,<10000,Dubai,SUV,6,Business Owner,No,Rental Fleet,Medium
+CUS00112,Individual,Arab Expat,18-24,>70000,Dubai,Sedan,7,Tourism Operator,No,Rental Fleet,High
+CUS00113,Luxury Buyer,Filipino Expat,45-54,>70000,Dubai,Sedan,1,Self Employed,No,Personal,Low
+CUS00114,Individual,Arab Expat,55+,40000-70000,Dubai,SUV,6,Government Employee,No,Business Operations,High
+CUS00115,Individual,Other Expat,18-24,>70000,Abu Dhabi,Sedan,6,Tourism Operator,Yes,Rental Fleet,Medium
+CUS00116,Taxi / Transport Operator,Filipino Expat,45-54,>70000,Abu Dhabi,EV,1,Government Employee,No,Corporate Fleet,High
+CUS00117,Individual,Filipino Expat,18-24,<10000,Fujairah,Luxury,7,Business Owner,Yes,Rental Fleet,Low
+CUS00118,Corporate,UAE National,55+,40000-70000,Abu Dhabi,SUV,5,Government Employee,Yes,Rental Fleet,Medium
+CUS00119,Government Entity,European Expat,18-24,18000-25000,Fujairah,Sedan,5,Government Employee,No,Personal,High
+CUS00120,Individual,Other Expat,18-24,18000-25000,Dubai,Sedan,7,Fleet Manager,No,Personal,Medium
+CUS00121,Individual,Other Expat,55+,40000-70000,Ajman,EV,6,Procurement Manager,Yes,Business Operations,High
+CUS00122,Rental Company,European Expat,35-44,18000-25000,Dubai,SUV,3,Business Owner,Yes,Family,High
+CUS00123,Individual,UAE National,18-24,>70000,Dubai,Pickup,5,Private Employee,No,Rental Fleet,Medium
+CUS00124,Individual,Other Expat,55+,40000-70000,Abu Dhabi,Pickup,1,Business Owner,Yes,Family,High
+CUS00125,Individual,Filipino Expat,45-54,40000-70000,Dubai,Sedan,4,Self Employed,No,Family,High
+CUS00126,Individual,European Expat,55+,25000-40000,Abu Dhabi,SUV,5,Procurement Manager,No,Personal,Low
+CUS00127,Individual,Pakistani Expat,25-34,10000-18000,Sharjah,SUV,7,Government Employee,No,Corporate Fleet,Low
+CUS00128,Individual,Filipino Expat,55+,>70000,Sharjah,SUV,2,Fleet Manager,No,Personal,Medium
+CUS00129,Government Entity,UAE National,35-44,40000-70000,Dubai,SUV,4,Fleet Manager,No,Rental Fleet,Medium
+CUS00130,Individual,Other Expat,55+,25000-40000,Dubai,SUV,7,Procurement Manager,No,Personal,Medium
+CUS00131,Government Entity,Arab Expat,18-24,25000-40000,Dubai,Sedan,7,Government Employee,No,Family,Medium
+CUS00132,Corporate,Arab Expat,55+,10000-18000,Dubai,Luxury,7,Government Employee,No,Family,Low
+CUS00133,Individual,Indian Expat,18-24,10000-18000,Dubai,SUV,7,Procurement Manager,No,Rental Fleet,High
+CUS00134,Corporate,Arab Expat,55+,18000-25000,Abu Dhabi,Commercial,7,Procurement Manager,No,Family,Medium
+CUS00135,Individual,Pakistani Expat,55+,<10000,Abu Dhabi,SUV,3,Fleet Manager,Yes,Corporate Fleet,Medium
+CUS00136,Individual,UAE National,18-24,40000-70000,Dubai,EV,5,Fleet Manager,No,Rental Fleet,High
+CUS00137,Individual,Filipino Expat,55+,>70000,Ajman,EV,2,Government Employee,No,Business Operations,Low
+CUS00138,Luxury Buyer,Other Expat,35-44,>70000,Abu Dhabi,EV,1,Fleet Manager,Yes,Personal,Low
+CUS00139,Corporate,Arab Expat,25-34,18000-25000,Umm Al Quwain,Sedan,3,Government Employee,No,Rental Fleet,Medium
+CUS00140,Individual,Pakistani Expat,18-24,18000-25000,Dubai,Luxury,1,Fleet Manager,No,Corporate Fleet,Medium
+CUS00141,Corporate,Other Expat,25-34,18000-25000,Sharjah,EV,1,Fleet Manager,Yes,Corporate Fleet,Medium
+CUS00142,Luxury Buyer,Arab Expat,18-24,18000-25000,Sharjah,Sedan,5,Self Employed,No,Family,High
+CUS00143,Corporate,Arab Expat,18-24,>70000,Fujairah,Commercial,6,Self Employed,No,Personal,Medium
+CUS00144,Individual,Other Expat,45-54,10000-18000,Fujairah,Sedan,2,Private Employee,Yes,Personal,Medium
+CUS00145,Government Entity,Other Expat,55+,<10000,Dubai,Pickup,6,Government Employee,Yes,Business Operations,Medium
+CUS00146,Individual,Arab Expat,25-34,>70000,Dubai,Luxury,4,Business Owner,No,Corporate Fleet,High
+CUS00147,Corporate,Other Expat,45-54,10000-18000,Umm Al Quwain,Luxury,5,Private Employee,No,Rental Fleet,Low
+CUS00148,Individual,Filipino Expat,35-44,25000-40000,Fujairah,Commercial,5,Fleet Manager,No,Family,Low
+CUS00149,Rental Company,European Expat,45-54,18000-25000,Dubai,SUV,5,Business Owner,Yes,Corporate Fleet,Low
+CUS00150,Corporate,Indian Expat,45-54,<10000,Dubai,EV,2,Tourism Operator,No,Corporate Fleet,Low
+CUS00151,Individual,Filipino Expat,18-24,18000-25000,Abu Dhabi,Sedan,2,Business Owner,No,Personal,High
+CUS00152,Individual,Pakistani Expat,45-54,>70000,Ajman,SUV,7,Private Employee,No,Rental Fleet,High
+CUS00153,Individual,Other Expat,25-34,40000-70000,Dubai,SUV,6,Fleet Manager,No,Personal,Medium
+CUS00154,Individual,European Expat,55+,25000-40000,Dubai,SUV,1,Business Owner,No,Business Operations,High
+CUS00155,Individual,Indian Expat,35-44,25000-40000,Abu Dhabi,SUV,1,Fleet Manager,No,Family,High
+CUS00156,Individual,Pakistani Expat,18-24,40000-70000,Sharjah,SUV,5,Fleet Manager,Yes,Rental Fleet,Medium
+CUS00157,Individual,European Expat,18-24,18000-25000,Abu Dhabi,Sedan,7,Business Owner,No,Family,High
+CUS00158,Individual,Other Expat,35-44,10000-18000,Dubai,Sedan,1,Government Employee,No,Family,High
+CUS00159,Individual,Other Expat,25-34,<10000,Sharjah,Luxury,6,Tourism Operator,No,Personal,Medium
+CUS00160,Individual,Pakistani Expat,35-44,40000-70000,Ajman,EV,4,Tourism Operator,No,Corporate Fleet,Low
+CUS00161,Corporate,Other Expat,18-24,>70000,Dubai,Sedan,3,Government Employee,Yes,Corporate Fleet,Medium
+CUS00162,Taxi / Transport Operator,Filipino Expat,35-44,10000-18000,Sharjah,EV,4,Procurement Manager,No,Corporate Fleet,High
+CUS00163,Individual,Filipino Expat,55+,10000-18000,Dubai,Sedan,5,Government Employee,No,Personal,Low
+CUS00164,Individual,European Expat,45-54,10000-18000,Dubai,Sedan,6,Self Employed,No,Rental Fleet,Low
+CUS00165,Corporate,Filipino Expat,35-44,>70000,Fujairah,Luxury,7,Business Owner,Yes,Rental Fleet,Medium
+CUS00166,Individual,UAE National,25-34,40000-70000,Sharjah,SUV,6,Tourism Operator,No,Personal,Low
+CUS00167,Individual,Filipino Expat,55+,<10000,Ajman,Sedan,5,Private Employee,No,Corporate Fleet,Medium
+CUS00168,Individual,Pakistani Expat,45-54,18000-25000,Dubai,SUV,6,Government Employee,Yes,Personal,Low
+CUS00169,Corporate,Arab Expat,18-24,18000-25000,Abu Dhabi,Sedan,7,Government Employee,No,Family,High
+CUS00170,Individual,UAE National,25-34,<10000,Fujairah,Sedan,4,Private Employee,No,Personal,High
+CUS00171,Luxury Buyer,European Expat,18-24,40000-70000,Umm Al Quwain,Luxury,5,Government Employee,No,Family,High
+CUS00172,Corporate,Pakistani Expat,55+,10000-18000,Sharjah,SUV,1,Private Employee,Yes,Family,Medium
+CUS00173,Individual,Other Expat,55+,10000-18000,Abu Dhabi,Sedan,5,Business Owner,Yes,Corporate Fleet,Medium
+CUS00174,Luxury Buyer,Other Expat,45-54,40000-70000,Sharjah,Sedan,1,Private Employee,No,Personal,Medium
+CUS00175,Individual,Other Expat,55+,>70000,Abu Dhabi,SUV,5,Private Employee,Yes,Rental Fleet,High
+CUS00176,Taxi / Transport Operator,Indian Expat,35-44,10000-18000,Dubai,SUV,2,Government Employee,Yes,Corporate Fleet,High
+CUS00177,Taxi / Transport Operator,European Expat,55+,18000-25000,Ras Al Khaimah,SUV,2,Procurement Manager,No,Business Operations,High
+CUS00178,Individual,Arab Expat,25-34,10000-18000,Sharjah,Luxury,6,Fleet Manager,No,Business Operations,Low
+CUS00179,Rental Company,European Expat,55+,18000-25000,Dubai,SUV,6,Private Employee,No,Business Operations,High
+CUS00180,Individual,European Expat,35-44,25000-40000,Ras Al Khaimah,Sedan,2,Tourism Operator,No,Corporate Fleet,Medium
+CUS00181,Individual,Filipino Expat,45-54,10000-18000,Dubai,Sedan,3,Fleet Manager,Yes,Corporate Fleet,High
+CUS00182,Individual,Filipino Expat,25-34,18000-25000,Umm Al Quwain,Sedan,5,Fleet Manager,Yes,Corporate Fleet,Low
+CUS00183,Individual,UAE National,18-24,18000-25000,Dubai,SUV,4,Tourism Operator,No,Family,Low
+CUS00184,Rental Company,Indian Expat,25-34,25000-40000,Fujairah,Pickup,5,Self Employed,No,Corporate Fleet,Medium
+CUS00185,Individual,Indian Expat,25-34,40000-70000,Fujairah,Sedan,3,Business Owner,Yes,Corporate Fleet,Medium
+CUS00186,Individual,Pakistani Expat,55+,<10000,Ras Al Khaimah,Luxury,7,Business Owner,No,Family,Medium
+CUS00187,Corporate,Filipino Expat,18-24,40000-70000,Ajman,Sedan,5,Private Employee,No,Business Operations,Medium
+CUS00188,Individual,Pakistani Expat,55+,>70000,Abu Dhabi,Pickup,5,Business Owner,Yes,Personal,Medium
+CUS00189,Individual,Pakistani Expat,25-34,10000-18000,Umm Al Quwain,Sedan,5,Fleet Manager,No,Business Operations,Low
+CUS00190,Individual,Filipino Expat,55+,25000-40000,Dubai,SUV,2,Fleet Manager,Yes,Corporate Fleet,High
+CUS00191,Individual,Other Expat,35-44,40000-70000,Abu Dhabi,Luxury,3,Fleet Manager,No,Business Operations,Medium
+CUS00192,Individual,UAE National,45-54,40000-70000,Dubai,SUV,3,Tourism Operator,Yes,Business Operations,Medium
+CUS00193,Individual,Arab Expat,55+,10000-18000,Sharjah,Commercial,6,Business Owner,No,Family,High
+CUS00194,Individual,Indian Expat,25-34,<10000,Sharjah,EV,5,Procurement Manager,Yes,Family,Low
+CUS00195,Individual,Indian Expat,45-54,40000-70000,Abu Dhabi,Sedan,7,Fleet Manager,No,Personal,High
+CUS00196,Individual,European Expat,45-54,40000-70000,Dubai,SUV,4,Government Employee,Yes,Rental Fleet,High
+CUS00197,Individual,European Expat,35-44,40000-70000,Abu Dhabi,Pickup,4,Private Employee,Yes,Corporate Fleet,High
+CUS00198,Individual,Other Expat,35-44,>70000,Fujairah,Commercial,2,Procurement Manager,No,Corporate Fleet,Medium
+CUS00199,Individual,Pakistani Expat,35-44,<10000,Fujairah,Pickup,5,Procurement Manager,No,Rental Fleet,Medium
+CUS00200,Luxury Buyer,Pakistani Expat,18-24,18000-25000,Ajman,SUV,4,Procurement Manager,No,Rental Fleet,Low
+CUS00201,Individual,European Expat,35-44,10000-18000,Abu Dhabi,Commercial,1,Fleet Manager,Yes,Family,Low
+CUS00202,Individual,UAE National,18-24,25000-40000,Abu Dhabi,Luxury,3,Procurement Manager,No,Personal,High
+CUS00203,Corporate,Indian Expat,45-54,>70000,Dubai,Sedan,4,Self Employed,Yes,Corporate Fleet,Medium
+CUS00204,Individual,European Expat,55+,10000-18000,Dubai,Pickup,5,Procurement Manager,Yes,Family,Medium
+CUS00205,Taxi / Transport Operator,Other Expat,45-54,25000-40000,Dubai,Commercial,2,Procurement Manager,No,Personal,Low
+CUS00206,Individual,Pakistani Expat,35-44,25000-40000,Sharjah,Commercial,6,Fleet Manager,No,Family,High
+CUS00207,Individual,Indian Expat,45-54,>70000,Dubai,SUV,3,Procurement Manager,Yes,Personal,High
+CUS00208,Individual,Indian Expat,25-34,40000-70000,Dubai,Luxury,7,Procurement Manager,No,Rental Fleet,High
+CUS00209,Individual,Indian Expat,45-54,18000-25000,Abu Dhabi,SUV,2,Business Owner,No,Rental Fleet,Low
+CUS00210,Individual,Arab Expat,55+,<10000,Dubai,SUV,3,Procurement Manager,No,Family,Low
+CUS00211,Individual,European Expat,55+,>70000,Abu Dhabi,SUV,7,Government Employee,Yes,Corporate Fleet,Medium
+CUS00212,Individual,Indian Expat,45-54,>70000,Dubai,SUV,5,Government Employee,No,Business Operations,Medium
+CUS00213,Corporate,Other Expat,25-34,>70000,Ajman,EV,7,Fleet Manager,Yes,Business Operations,Medium
+CUS00214,Individual,UAE National,18-24,40000-70000,Abu Dhabi,Commercial,5,Private Employee,Yes,Family,Medium
+CUS00215,Government Entity,European Expat,55+,25000-40000,Abu Dhabi,Luxury,1,Fleet Manager,No,Personal,Medium
+CUS00216,Individual,Arab Expat,45-54,>70000,Abu Dhabi,Sedan,7,Government Employee,Yes,Rental Fleet,Medium
+CUS00217,Rental Company,UAE National,45-54,18000-25000,Sharjah,Sedan,6,Business Owner,Yes,Personal,Medium
+CUS00218,Individual,Other Expat,45-54,18000-25000,Abu Dhabi,Pickup,4,Self Employed,No,Rental Fleet,Low
+CUS00219,Individual,European Expat,35-44,<10000,Sharjah,Sedan,2,Fleet Manager,No,Business Operations,Low
+CUS00220,Corporate,UAE National,35-44,25000-40000,Dubai,SUV,6,Procurement Manager,No,Business Operations,Medium
+CUS00221,Rental Company,Pakistani Expat,25-34,>70000,Dubai,Sedan,7,Business Owner,Yes,Rental Fleet,High
+CUS00222,Corporate,Indian Expat,18-24,<10000,Ras Al Khaimah,SUV,5,Business Owner,No,Business Operations,High
+CUS00223,Corporate,Filipino Expat,45-54,10000-18000,Dubai,Pickup,5,Private Employee,Yes,Family,High
+CUS00224,Luxury Buyer,Arab Expat,35-44,40000-70000,Dubai,Commercial,5,Tourism Operator,No,Family,Medium
+CUS00225,Government Entity,Filipino Expat,35-44,18000-25000,Umm Al Quwain,Sedan,1,Fleet Manager,Yes,Rental Fleet,High
+CUS00226,Individual,European Expat,45-54,40000-70000,Umm Al Quwain,Commercial,3,Procurement Manager,No,Rental Fleet,Low
+CUS00227,Individual,Indian Expat,25-34,18000-25000,Dubai,Sedan,7,Procurement Manager,Yes,Rental Fleet,Low
+CUS00228,Individual,Indian Expat,45-54,10000-18000,Umm Al Quwain,Sedan,3,Private Employee,No,Personal,Medium
+CUS00229,Government Entity,Indian Expat,18-24,18000-25000,Dubai,Pickup,4,Procurement Manager,Yes,Personal,Low
+CUS00230,Rental Company,Indian Expat,45-54,10000-18000,Sharjah,Luxury,7,Government Employee,No,Personal,Low
+CUS00231,Luxury Buyer,Other Expat,45-54,10000-18000,Umm Al Quwain,SUV,6,Fleet Manager,Yes,Rental Fleet,Low
+CUS00232,Individual,Arab Expat,35-44,18000-25000,Ajman,Sedan,3,Government Employee,No,Rental Fleet,Low
+CUS00233,Rental Company,Pakistani Expat,25-34,18000-25000,Sharjah,Pickup,3,Self Employed,Yes,Business Operations,Low
+CUS00234,Corporate,Arab Expat,55+,>70000,Dubai,Sedan,4,Government Employee,Yes,Family,Medium
+CUS00235,Individual,Arab Expat,35-44,18000-25000,Abu Dhabi,SUV,7,Tourism Operator,No,Rental Fleet,Medium
+CUS00236,Individual,European Expat,55+,25000-40000,Ajman,SUV,2,Fleet Manager,Yes,Business Operations,Low
+CUS00237,Rental Company,UAE National,18-24,25000-40000,Dubai,EV,2,Tourism Operator,Yes,Personal,High
+CUS00238,Individual,UAE National,55+,>70000,Dubai,Sedan,6,Fleet Manager,No,Rental Fleet,Low
+CUS00239,Individual,Arab Expat,35-44,40000-70000,Abu Dhabi,SUV,3,Business Owner,No,Family,Low
+CUS00240,Taxi / Transport Operator,Arab Expat,55+,18000-25000,Abu Dhabi,SUV,7,Government Employee,No,Rental Fleet,Low
+CUS00241,Individual,European Expat,25-34,18000-25000,Abu Dhabi,Sedan,6,Tourism Operator,Yes,Personal,Low
+CUS00242,Individual,European Expat,18-24,>70000,Abu Dhabi,Sedan,2,Business Owner,No,Rental Fleet,High
+CUS00243,Rental Company,UAE National,55+,<10000,Abu Dhabi,EV,2,Private Employee,No,Corporate Fleet,Low
+CUS00244,Taxi / Transport Operator,Arab Expat,55+,>70000,Sharjah,SUV,1,Private Employee,No,Personal,Low
+CUS00245,Individual,Filipino Expat,18-24,18000-25000,Ajman,Pickup,2,Fleet Manager,Yes,Business Operations,Medium
+CUS00246,Individual,European Expat,25-34,>70000,Abu Dhabi,Sedan,6,Business Owner,No,Personal,Low
+CUS00247,Individual,Other Expat,55+,40000-70000,Ras Al Khaimah,Sedan,4,Tourism Operator,No,Personal,High
+CUS00248,Individual,Pakistani Expat,55+,25000-40000,Umm Al Quwain,Sedan,4,Private Employee,No,Personal,High
+CUS00249,Individual,Pakistani Expat,25-34,25000-40000,Dubai,SUV,6,Tourism Operator,Yes,Rental Fleet,Medium
+CUS00250,Individual,Filipino Expat,35-44,18000-25000,Dubai,Commercial,1,Private Employee,Yes,Family,Medium
+CUS00251,Individual,UAE National,18-24,18000-25000,Abu Dhabi,Sedan,5,Business Owner,No,Rental Fleet,Low
+CUS00252,Individual,Arab Expat,25-34,40000-70000,Abu Dhabi,SUV,5,Private Employee,No,Family,Low
+CUS00253,Individual,Indian Expat,45-54,18000-25000,Dubai,SUV,4,Government Employee,No,Personal,Medium
+CUS00254,Individual,Arab Expat,55+,10000-18000,Dubai,Luxury,4,Business Owner,Yes,Corporate Fleet,Low
+CUS00255,Luxury Buyer,Other Expat,35-44,25000-40000,Abu Dhabi,Luxury,3,Self Employed,Yes,Corporate Fleet,Medium
+CUS00256,Individual,Indian Expat,45-54,18000-25000,Sharjah,Sedan,3,Procurement Manager,No,Business Operations,Low
+CUS00257,Individual,Pakistani Expat,18-24,40000-70000,Dubai,Pickup,2,Fleet Manager,Yes,Business Operations,Low
+CUS00258,Luxury Buyer,Filipino Expat,35-44,>70000,Abu Dhabi,Luxury,1,Tourism Operator,No,Rental Fleet,Low
+CUS00259,Individual,European Expat,45-54,25000-40000,Dubai,Luxury,1,Self Employed,No,Business Operations,Medium
+CUS00260,Individual,Filipino Expat,55+,<10000,Fujairah,EV,7,Government Employee,Yes,Personal,Low
+CUS00261,Individual,UAE National,55+,>70000,Abu Dhabi,Luxury,6,Procurement Manager,No,Corporate Fleet,Medium
+CUS00262,Individual,European Expat,55+,40000-70000,Dubai,SUV,5,Procurement Manager,Yes,Rental Fleet,Medium
+CUS00263,Individual,Arab Expat,25-34,18000-25000,Ajman,Sedan,1,Self Employed,Yes,Corporate Fleet,Medium
+CUS00264,Taxi / Transport Operator,European Expat,25-34,18000-25000,Dubai,EV,3,Government Employee,No,Family,High
+CUS00265,Individual,European Expat,45-54,18000-25000,Abu Dhabi,Sedan,1,Government Employee,Yes,Personal,Low
+CUS00266,Government Entity,Indian Expat,25-34,40000-70000,Sharjah,Luxury,2,Fleet Manager,Yes,Corporate Fleet,High
+CUS00267,Individual,European Expat,25-34,10000-18000,Abu Dhabi,Pickup,6,Procurement Manager,No,Rental Fleet,Low
+CUS00268,Corporate,Filipino Expat,45-54,<10000,Ras Al Khaimah,Sedan,6,Private Employee,Yes,Corporate Fleet,High
+CUS00269,Rental Company,Other Expat,55+,10000-18000,Dubai,SUV,3,Government Employee,Yes,Rental Fleet,Low
+CUS00270,Individual,European Expat,35-44,40000-70000,Ras Al Khaimah,Sedan,4,Fleet Manager,No,Business Operations,Low
+CUS00271,Individual,Other Expat,35-44,40000-70000,Ras Al Khaimah,Luxury,5,Business Owner,Yes,Corporate Fleet,Low
+CUS00272,Individual,Indian Expat,55+,25000-40000,Dubai,Sedan,4,Fleet Manager,Yes,Business Operations,Medium
+CUS00273,Individual,European Expat,25-34,40000-70000,Abu Dhabi,Sedan,2,Self Employed,No,Family,Low
+CUS00274,Individual,Pakistani Expat,18-24,25000-40000,Abu Dhabi,SUV,2,Private Employee,No,Business Operations,High
+CUS00275,Individual,European Expat,45-54,25000-40000,Abu Dhabi,Sedan,2,Business Owner,Yes,Family,Medium
+CUS00276,Individual,Other Expat,45-54,40000-70000,Dubai,SUV,6,Tourism Operator,No,Business Operations,High
+CUS00277,Individual,Other Expat,35-44,40000-70000,Dubai,Pickup,7,Tourism Operator,Yes,Rental Fleet,High
+CUS00278,Individual,European Expat,25-34,18000-25000,Abu Dhabi,Pickup,7,Business Owner,No,Corporate Fleet,Medium
+CUS00279,Government Entity,UAE National,25-34,10000-18000,Dubai,EV,7,Procurement Manager,No,Business Operations,High
+CUS00280,Individual,Other Expat,25-34,<10000,Sharjah,Pickup,5,Government Employee,No,Business Operations,High
+CUS00281,Individual,Arab Expat,35-44,40000-70000,Umm Al Quwain,SUV,6,Tourism Operator,Yes,Family,Medium
+CUS00282,Taxi / Transport Operator,Indian Expat,25-34,10000-18000,Umm Al Quwain,EV,2,Procurement Manager,No,Family,High
+CUS00283,Individual,European Expat,45-54,25000-40000,Dubai,Luxury,4,Business Owner,Yes,Rental Fleet,High
+CUS00284,Corporate,Filipino Expat,45-54,18000-25000,Sharjah,EV,5,Business Owner,Yes,Rental Fleet,High
+CUS00285,Individual,Arab Expat,45-54,10000-18000,Abu Dhabi,SUV,4,Tourism Operator,Yes,Rental Fleet,Medium
+CUS00286,Individual,Indian Expat,55+,25000-40000,Dubai,Sedan,7,Government Employee,Yes,Personal,Low
+CUS00287,Individual,Other Expat,25-34,25000-40000,Ras Al Khaimah,SUV,4,Business Owner,No,Family,High
+CUS00288,Taxi / Transport Operator,Other Expat,35-44,<10000,Ras Al Khaimah,SUV,6,Government Employee,No,Personal,Medium
+CUS00289,Individual,European Expat,35-44,>70000,Sharjah,SUV,6,Tourism Operator,Yes,Rental Fleet,High
+CUS00290,Individual,UAE National,25-34,40000-70000,Dubai,SUV,2,Fleet Manager,No,Personal,Low
+CUS00291,Individual,Filipino Expat,25-34,25000-40000,Ajman,Commercial,1,Private Employee,No,Personal,High
+CUS00292,Rental Company,Pakistani Expat,25-34,25000-40000,Dubai,Sedan,7,Tourism Operator,Yes,Family,Low
+CUS00293,Individual,Filipino Expat,35-44,>70000,Dubai,Luxury,2,Procurement Manager,Yes,Rental Fleet,High
+CUS00294,Individual,UAE National,25-34,<10000,Ras Al Khaimah,SUV,5,Procurement Manager,No,Corporate Fleet,Medium
+CUS00295,Individual,UAE National,25-34,40000-70000,Dubai,SUV,5,Fleet Manager,No,Personal,High
+CUS00296,Government Entity,Indian Expat,45-54,18000-25000,Dubai,Luxury,6,Business Owner,Yes,Rental Fleet,Medium
+CUS00297,Individual,Arab Expat,18-24,18000-25000,Abu Dhabi,Luxury,3,Private Employee,No,Business Operations,Medium
+CUS00298,Individual,Other Expat,18-24,<10000,Sharjah,Pickup,5,Business Owner,Yes,Corporate Fleet,Low
+CUS00299,Individual,Arab Expat,35-44,>70000,Dubai,Pickup,6,Fleet Manager,No,Rental Fleet,High
+CUS00300,Individual,Indian Expat,35-44,<10000,Sharjah,Sedan,3,Business Owner,Yes,Family,High
+CUS00301,Individual,European Expat,18-24,18000-25000,Sharjah,Pickup,6,Self Employed,Yes,Personal,Low
+CUS00302,Individual,Arab Expat,18-24,18000-25000,Abu Dhabi,Sedan,6,Procurement Manager,Yes,Personal,Low
+CUS00303,Corporate,Pakistani Expat,55+,40000-70000,Sharjah,SUV,7,Tourism Operator,No,Family,Medium
+CUS00304,Individual,UAE National,18-24,18000-25000,Ajman,SUV,7,Self Employed,No,Business Operations,Low
+CUS00305,Individual,Filipino Expat,45-54,40000-70000,Umm Al Quwain,Luxury,3,Business Owner,No,Business Operations,Low
+CUS00306,Individual,Arab Expat,18-24,10000-18000,Dubai,SUV,6,Fleet Manager,Yes,Personal,Low
+CUS00307,Individual,Indian Expat,25-34,<10000,Abu Dhabi,Sedan,5,Tourism Operator,No,Family,Medium
+CUS00308,Individual,Other Expat,18-24,40000-70000,Fujairah,SUV,3,Business Owner,Yes,Family,Low
+CUS00309,Rental Company,UAE National,45-54,18000-25000,Umm Al Quwain,Commercial,7,Tourism Operator,No,Corporate Fleet,Low
+CUS00310,Individual,Arab Expat,35-44,>70000,Dubai,SUV,5,Private Employee,No,Corporate Fleet,High
+CUS00311,Luxury Buyer,European Expat,55+,10000-18000,Umm Al Quwain,Pickup,2,Business Owner,No,Personal,Low
+CUS00312,Individual,UAE National,35-44,<10000,Sharjah,Luxury,7,Procurement Manager,No,Corporate Fleet,Low
+CUS00313,Individual,UAE National,25-34,>70000,Umm Al Quwain,Sedan,3,Business Owner,Yes,Family,High
+CUS00314,Individual,European Expat,18-24,40000-70000,Ras Al Khaimah,Sedan,1,Fleet Manager,Yes,Rental Fleet,Low
+CUS00315,Individual,Indian Expat,25-34,18000-25000,Dubai,Luxury,3,Tourism Operator,No,Rental Fleet,High
+CUS00316,Rental Company,Indian Expat,18-24,10000-18000,Abu Dhabi,Sedan,2,Tourism Operator,Yes,Family,Low
+CUS00317,Individual,Arab Expat,35-44,10000-18000,Abu Dhabi,Sedan,4,Government Employee,No,Corporate Fleet,Low
+CUS00318,Individual,European Expat,55+,<10000,Ajman,SUV,2,Tourism Operator,No,Family,Low
+CUS00319,Corporate,UAE National,35-44,18000-25000,Umm Al Quwain,Sedan,7,Private Employee,Yes,Rental Fleet,Medium
+CUS00320,Individual,UAE National,25-34,<10000,Abu Dhabi,SUV,1,Business Owner,Yes,Family,Low
+CUS00321,Rental Company,European Expat,18-24,40000-70000,Abu Dhabi,Luxury,5,Government Employee,Yes,Personal,Low
+CUS00322,Individual,UAE National,35-44,<10000,Sharjah,Pickup,1,Self Employed,Yes,Family,High
+CUS00323,Individual,Filipino Expat,45-54,10000-18000,Sharjah,Sedan,3,Private Employee,Yes,Corporate Fleet,Medium
+CUS00324,Individual,Arab Expat,25-34,>70000,Dubai,Luxury,3,Self Employed,No,Business Operations,Medium
+CUS00325,Individual,Indian Expat,55+,10000-18000,Dubai,SUV,6,Tourism Operator,Yes,Rental Fleet,High
+CUS00326,Individual,Arab Expat,55+,18000-25000,Abu Dhabi,Sedan,4,Government Employee,Yes,Personal,Medium
+CUS00327,Individual,Pakistani Expat,18-24,25000-40000,Dubai,EV,5,Government Employee,Yes,Family,Low
+CUS00328,Individual,Other Expat,18-24,10000-18000,Dubai,Sedan,5,Tourism Operator,No,Corporate Fleet,Low
+CUS00329,Individual,European Expat,35-44,40000-70000,Sharjah,Pickup,1,Procurement Manager,No,Business Operations,High
+CUS00330,Individual,Other Expat,45-54,40000-70000,Fujairah,EV,3,Private Employee,No,Personal,Low
+CUS00331,Individual,Filipino Expat,18-24,18000-25000,Sharjah,SUV,5,Private Employee,Yes,Corporate Fleet,High
+CUS00332,Individual,UAE National,18-24,10000-18000,Ajman,EV,5,Procurement Manager,Yes,Personal,High
+CUS00333,Government Entity,European Expat,45-54,40000-70000,Umm Al Quwain,Sedan,1,Government Employee,No,Corporate Fleet,Low
+CUS00334,Luxury Buyer,European Expat,45-54,>70000,Sharjah,Sedan,3,Private Employee,No,Family,High
+CUS00335,Individual,European Expat,35-44,10000-18000,Dubai,SUV,2,Procurement Manager,Yes,Business Operations,Medium
+CUS00336,Government Entity,Indian Expat,55+,18000-25000,Ajman,Sedan,7,Fleet Manager,Yes,Business Operations,Low
+CUS00337,Luxury Buyer,Indian Expat,35-44,18000-25000,Dubai,Pickup,2,Procurement Manager,Yes,Corporate Fleet,Medium
+CUS00338,Individual,Pakistani Expat,35-44,<10000,Dubai,Luxury,6,Business Owner,Yes,Rental Fleet,Medium
+CUS00339,Corporate,Filipino Expat,45-54,18000-25000,Umm Al Quwain,EV,5,Self Employed,Yes,Rental Fleet,High
+CUS00340,Individual,UAE National,18-24,18000-25000,Sharjah,SUV,1,Government Employee,No,Personal,Low
+CUS00341,Individual,UAE National,55+,<10000,Ras Al Khaimah,SUV,3,Fleet Manager,No,Personal,Medium
+CUS00342,Luxury Buyer,Indian Expat,18-24,<10000,Dubai,EV,3,Private Employee,Yes,Rental Fleet,High
+CUS00343,Individual,European Expat,35-44,18000-25000,Fujairah,Sedan,2,Business Owner,Yes,Rental Fleet,High
+CUS00344,Individual,UAE National,45-54,<10000,Abu Dhabi,SUV,3,Tourism Operator,No,Family,Low
+CUS00345,Individual,UAE National,45-54,<10000,Dubai,SUV,3,Tourism Operator,No,Rental Fleet,Medium
+CUS00346,Taxi / Transport Operator,Filipino Expat,25-34,18000-25000,Dubai,Luxury,4,Government Employee,Yes,Rental Fleet,Low
+CUS00347,Individual,Pakistani Expat,55+,<10000,Abu Dhabi,SUV,2,Tourism Operator,Yes,Personal,High
+CUS00348,Individual,Arab Expat,25-34,40000-70000,Abu Dhabi,Commercial,1,Tourism Operator,No,Business Operations,Medium
+CUS00349,Luxury Buyer,Arab Expat,25-34,25000-40000,Sharjah,Commercial,3,Business Owner,No,Personal,High
+CUS00350,Individual,Arab Expat,25-34,<10000,Abu Dhabi,Sedan,7,Self Employed,Yes,Family,Low
+CUS00351,Rental Company,European Expat,45-54,10000-18000,Dubai,Sedan,7,Procurement Manager,Yes,Business Operations,Medium
+CUS00352,Individual,UAE National,45-54,40000-70000,Sharjah,Pickup,4,Fleet Manager,No,Corporate Fleet,High
+CUS00353,Individual,Arab Expat,55+,40000-70000,Ras Al Khaimah,Pickup,7,Self Employed,Yes,Rental Fleet,Low
+CUS00354,Individual,UAE National,18-24,40000-70000,Sharjah,Pickup,7,Business Owner,No,Business Operations,Medium
+CUS00355,Government Entity,Arab Expat,55+,25000-40000,Dubai,Luxury,1,Private Employee,No,Rental Fleet,Low
+CUS00356,Individual,Filipino Expat,35-44,>70000,Sharjah,Sedan,2,Business Owner,No,Corporate Fleet,Medium
+CUS00357,Individual,Pakistani Expat,45-54,>70000,Ajman,SUV,6,Business Owner,Yes,Family,Medium
+CUS00358,Luxury Buyer,Pakistani Expat,45-54,40000-70000,Abu Dhabi,EV,6,Business Owner,Yes,Rental Fleet,Low
+CUS00359,Taxi / Transport Operator,Arab Expat,35-44,<10000,Abu Dhabi,Sedan,5,Tourism Operator,Yes,Personal,Medium
+CUS00360,Corporate,Arab Expat,55+,<10000,Abu Dhabi,Pickup,2,Private Employee,Yes,Personal,Low
+CUS00361,Individual,Indian Expat,35-44,18000-25000,Dubai,Sedan,7,Self Employed,No,Personal,High
+CUS00362,Individual,Indian Expat,45-54,40000-70000,Abu Dhabi,Luxury,5,Government Employee,No,Family,Medium
+CUS00363,Corporate,Filipino Expat,18-24,10000-18000,Sharjah,SUV,7,Fleet Manager,Yes,Family,High
+CUS00364,Individual,Arab Expat,18-24,>70000,Dubai,Luxury,1,Self Employed,Yes,Family,High
+CUS00365,Rental Company,Pakistani Expat,35-44,25000-40000,Dubai,Luxury,4,Tourism Operator,No,Rental Fleet,Medium
+CUS00366,Individual,Arab Expat,45-54,40000-70000,Dubai,Sedan,1,Business Owner,No,Business Operations,High
+CUS00367,Individual,Filipino Expat,18-24,18000-25000,Dubai,Luxury,3,Procurement Manager,No,Corporate Fleet,Medium
+CUS00368,Individual,Indian Expat,25-34,40000-70000,Fujairah,Luxury,7,Private Employee,Yes,Business Operations,Medium
+CUS00369,Individual,European Expat,45-54,18000-25000,Sharjah,Pickup,3,Self Employed,No,Rental Fleet,High
+CUS00370,Individual,Indian Expat,35-44,>70000,Sharjah,Sedan,6,Private Employee,No,Corporate Fleet,High
+CUS00371,Individual,Arab Expat,25-34,18000-25000,Dubai,Luxury,1,Self Employed,Yes,Corporate Fleet,High
+CUS00372,Rental Company,European Expat,35-44,>70000,Ajman,SUV,1,Private Employee,No,Family,High
+CUS00373,Government Entity,Pakistani Expat,35-44,40000-70000,Abu Dhabi,EV,3,Self Employed,Yes,Rental Fleet,Low
+CUS00374,Government Entity,UAE National,45-54,10000-18000,Sharjah,Commercial,5,Business Owner,No,Business Operations,Medium
+CUS00375,Individual,Indian Expat,35-44,25000-40000,Ras Al Khaimah,SUV,5,Self Employed,Yes,Corporate Fleet,High
+CUS00376,Individual,Indian Expat,35-44,>70000,Dubai,SUV,1,Business Owner,No,Corporate Fleet,Low
+CUS00377,Corporate,Filipino Expat,18-24,10000-18000,Dubai,Pickup,5,Self Employed,No,Rental Fleet,Medium
+CUS00378,Luxury Buyer,Indian Expat,35-44,<10000,Abu Dhabi,SUV,3,Tourism Operator,Yes,Personal,High
+CUS00379,Individual,Pakistani Expat,35-44,10000-18000,Sharjah,SUV,1,Self Employed,No,Family,Low
+CUS00380,Rental Company,European Expat,55+,40000-70000,Dubai,SUV,5,Government Employee,No,Family,Medium
+CUS00381,Luxury Buyer,Indian Expat,45-54,<10000,Abu Dhabi,Pickup,2,Private Employee,Yes,Family,High
+CUS00382,Individual,European Expat,18-24,25000-40000,Abu Dhabi,SUV,6,Government Employee,Yes,Business Operations,Low
+CUS00383,Individual,European Expat,18-24,25000-40000,Sharjah,SUV,4,Self Employed,Yes,Business Operations,Medium
+CUS00384,Individual,European Expat,18-24,18000-25000,Dubai,Luxury,4,Procurement Manager,Yes,Business Operations,Medium
+CUS00385,Individual,UAE National,55+,>70000,Sharjah,Sedan,5,Business Owner,No,Personal,Low
+CUS00386,Individual,Other Expat,55+,10000-18000,Sharjah,Pickup,3,Procurement Manager,No,Corporate Fleet,Low
+CUS00387,Individual,Filipino Expat,35-44,10000-18000,Abu Dhabi,SUV,1,Business Owner,Yes,Personal,High
+CUS00388,Individual,Arab Expat,18-24,>70000,Dubai,SUV,6,Business Owner,No,Family,Medium
+CUS00389,Luxury Buyer,UAE National,25-34,<10000,Dubai,Sedan,7,Government Employee,No,Corporate Fleet,Medium
+CUS00390,Corporate,UAE National,18-24,10000-18000,Dubai,Pickup,6,Procurement Manager,Yes,Corporate Fleet,Medium
+CUS00391,Taxi / Transport Operator,European Expat,18-24,18000-25000,Fujairah,SUV,7,Government Employee,Yes,Personal,Medium
+CUS00392,Individual,European Expat,45-54,25000-40000,Abu Dhabi,EV,6,Tourism Operator,Yes,Personal,Low
+CUS00393,Individual,Indian Expat,18-24,25000-40000,Dubai,Commercial,5,Self Employed,No,Family,High
+CUS00394,Individual,European Expat,25-34,25000-40000,Abu Dhabi,SUV,4,Business Owner,No,Rental Fleet,Low
+CUS00395,Individual,Other Expat,55+,>70000,Sharjah,SUV,5,Procurement Manager,Yes,Corporate Fleet,High
+CUS00396,Individual,European Expat,25-34,25000-40000,Sharjah,SUV,3,Procurement Manager,No,Family,High
+CUS00397,Taxi / Transport Operator,Indian Expat,55+,25000-40000,Sharjah,SUV,7,Self Employed,Yes,Personal,Medium
+CUS00398,Individual,Arab Expat,25-34,40000-70000,Abu Dhabi,SUV,6,Self Employed,No,Family,Low
+CUS00399,Individual,Other Expat,45-54,25000-40000,Ajman,Sedan,3,Business Owner,No,Personal,Low
+CUS00400,Individual,Other Expat,18-24,40000-70000,Dubai,Sedan,5,Procurement Manager,No,Business Operations,High
+CUS00401,Individual,Pakistani Expat,18-24,10000-18000,Sharjah,Commercial,7,Self Employed,No,Business Operations,High
+CUS00402,Individual,Filipino Expat,18-24,<10000,Sharjah,Sedan,7,Procurement Manager,Yes,Personal,Medium
+CUS00403,Individual,Arab Expat,55+,18000-25000,Sharjah,Pickup,6,Business Owner,Yes,Family,Medium
+CUS00404,Individual,UAE National,35-44,40000-70000,Sharjah,Pickup,2,Private Employee,Yes,Rental Fleet,Low
+CUS00405,Individual,UAE National,45-54,<10000,Ajman,Pickup,6,Tourism Operator,Yes,Rental Fleet,Medium
+CUS00406,Individual,Filipino Expat,18-24,40000-70000,Fujairah,SUV,6,Business Owner,No,Business Operations,Medium
+CUS00407,Taxi / Transport Operator,European Expat,55+,10000-18000,Ajman,Commercial,6,Tourism Operator,Yes,Personal,Medium
+CUS00408,Individual,Filipino Expat,45-54,40000-70000,Sharjah,SUV,6,Tourism Operator,Yes,Corporate Fleet,Medium
+CUS00409,Luxury Buyer,Indian Expat,25-34,25000-40000,Umm Al Quwain,Sedan,5,Procurement Manager,No,Business Operations,Medium
+CUS00410,Corporate,Indian Expat,25-34,40000-70000,Fujairah,Luxury,6,Government Employee,No,Family,High
+CUS00411,Individual,European Expat,35-44,>70000,Fujairah,Sedan,1,Tourism Operator,No,Business Operations,Medium
+CUS00412,Individual,European Expat,55+,18000-25000,Fujairah,Pickup,7,Self Employed,Yes,Business Operations,Low
+CUS00413,Individual,Indian Expat,35-44,10000-18000,Dubai,Luxury,3,Procurement Manager,No,Family,Low
+CUS00414,Individual,UAE National,35-44,25000-40000,Dubai,Pickup,1,Fleet Manager,Yes,Business Operations,Medium
+CUS00415,Individual,Pakistani Expat,18-24,25000-40000,Ajman,Pickup,4,Self Employed,No,Business Operations,Low
+CUS00416,Individual,Other Expat,45-54,10000-18000,Dubai,Luxury,6,Procurement Manager,No,Business Operations,High
+CUS00417,Corporate,Indian Expat,35-44,25000-40000,Dubai,Pickup,2,Procurement Manager,Yes,Family,Low
+CUS00418,Corporate,Pakistani Expat,55+,18000-25000,Dubai,SUV,2,Private Employee,No,Personal,Medium
+CUS00419,Individual,Pakistani Expat,55+,<10000,Fujairah,SUV,7,Procurement Manager,No,Rental Fleet,High
+CUS00420,Individual,Arab Expat,25-34,10000-18000,Dubai,Luxury,5,Business Owner,Yes,Rental Fleet,High
+CUS00421,Individual,Indian Expat,35-44,18000-25000,Dubai,SUV,3,Government Employee,Yes,Business Operations,High
+CUS00422,Individual,European Expat,18-24,<10000,Abu Dhabi,Pickup,6,Government Employee,No,Family,High
+CUS00423,Individual,European Expat,35-44,25000-40000,Sharjah,Commercial,7,Business Owner,No,Corporate Fleet,High
+CUS00424,Corporate,Other Expat,35-44,40000-70000,Dubai,Sedan,7,Fleet Manager,No,Rental Fleet,Low
+CUS00425,Individual,UAE National,18-24,10000-18000,Sharjah,SUV,7,Fleet Manager,Yes,Personal,Low
+CUS00426,Individual,Filipino Expat,18-24,10000-18000,Ajman,EV,5,Tourism Operator,No,Personal,High
+CUS00427,Individual,UAE National,18-24,<10000,Dubai,Pickup,1,Private Employee,No,Business Operations,Low
+CUS00428,Individual,Filipino Expat,45-54,>70000,Dubai,SUV,4,Self Employed,No,Personal,Medium
+CUS00429,Individual,Arab Expat,18-24,>70000,Abu Dhabi,Luxury,5,Business Owner,Yes,Corporate Fleet,High
+CUS00430,Individual,UAE National,35-44,25000-40000,Ajman,SUV,4,Self Employed,Yes,Rental Fleet,Low
+CUS00431,Individual,Other Expat,55+,18000-25000,Dubai,Sedan,6,Private Employee,No,Corporate Fleet,Low
+CUS00432,Individual,UAE National,55+,40000-70000,Abu Dhabi,SUV,4,Fleet Manager,Yes,Corporate Fleet,Low
+CUS00433,Corporate,Filipino Expat,55+,10000-18000,Fujairah,Sedan,2,Private Employee,Yes,Business Operations,Medium
+CUS00434,Individual,Other Expat,18-24,40000-70000,Dubai,Pickup,4,Procurement Manager,Yes,Corporate Fleet,High
+CUS00435,Individual,Filipino Expat,35-44,18000-25000,Dubai,Pickup,2,Procurement Manager,Yes,Personal,Medium
+CUS00436,Individual,Filipino Expat,35-44,40000-70000,Fujairah,SUV,6,Government Employee,Yes,Business Operations,High
+CUS00437,Individual,UAE National,35-44,10000-18000,Dubai,Sedan,7,Private Employee,No,Corporate Fleet,Medium
+CUS00438,Individual,Filipino Expat,45-54,18000-25000,Sharjah,EV,7,Government Employee,No,Business Operations,Low
+CUS00439,Individual,Other Expat,25-34,40000-70000,Sharjah,EV,2,Government Employee,Yes,Personal,Low
+CUS00440,Government Entity,Arab Expat,45-54,40000-70000,Sharjah,EV,2,Business Owner,No,Business Operations,High
+CUS00441,Individual,Indian Expat,55+,>70000,Ajman,Sedan,7,Government Employee,Yes,Rental Fleet,High
+CUS00442,Individual,European Expat,25-34,40000-70000,Abu Dhabi,Sedan,6,Private Employee,Yes,Rental Fleet,Low
+CUS00443,Individual,Indian Expat,45-54,18000-25000,Fujairah,Luxury,1,Private Employee,No,Family,Low
+CUS00444,Individual,Arab Expat,35-44,25000-40000,Dubai,Luxury,4,Self Employed,Yes,Personal,High
+CUS00445,Individual,Other Expat,35-44,>70000,Sharjah,Sedan,3,Fleet Manager,Yes,Rental Fleet,High
+CUS00446,Individual,UAE National,55+,18000-25000,Sharjah,EV,4,Private Employee,No,Corporate Fleet,Medium
+CUS00447,Individual,Arab Expat,25-34,25000-40000,Abu Dhabi,Luxury,2,Private Employee,Yes,Business Operations,High
+CUS00448,Individual,Arab Expat,18-24,>70000,Dubai,SUV,2,Self Employed,No,Personal,Medium
+CUS00449,Individual,European Expat,45-54,<10000,Abu Dhabi,Luxury,2,Business Owner,Yes,Business Operations,High
+CUS00450,Individual,Arab Expat,25-34,<10000,Sharjah,SUV,2,Government Employee,Yes,Business Operations,Medium
+CUS00451,Individual,European Expat,35-44,<10000,Abu Dhabi,SUV,2,Self Employed,No,Rental Fleet,Low
+CUS00452,Individual,Arab Expat,25-34,40000-70000,Abu Dhabi,SUV,6,Fleet Manager,No,Family,High
+CUS00453,Individual,UAE National,25-34,25000-40000,Fujairah,Luxury,4,Private Employee,Yes,Personal,Low
+CUS00454,Individual,Other Expat,25-34,40000-70000,Fujairah,Luxury,1,Private Employee,No,Business Operations,High
+CUS00455,Individual,UAE National,18-24,25000-40000,Ajman,Sedan,6,Private Employee,Yes,Rental Fleet,High
+CUS00456,Individual,Filipino Expat,25-34,25000-40000,Ras Al Khaimah,Luxury,7,Tourism Operator,No,Corporate Fleet,High
+CUS00457,Rental Company,Arab Expat,18-24,25000-40000,Fujairah,EV,2,Government Employee,No,Family,Low
+CUS00458,Individual,Indian Expat,18-24,>70000,Ras Al Khaimah,Sedan,6,Tourism Operator,Yes,Business Operations,High
+CUS00459,Individual,European Expat,35-44,25000-40000,Dubai,Luxury,3,Business Owner,Yes,Rental Fleet,High
+CUS00460,Individual,Arab Expat,35-44,40000-70000,Dubai,Sedan,3,Procurement Manager,No,Family,Medium
+CUS00461,Individual,Arab Expat,55+,25000-40000,Abu Dhabi,SUV,3,Government Employee,No,Rental Fleet,High
+CUS00462,Individual,Indian Expat,45-54,>70000,Ras Al Khaimah,SUV,2,Business Owner,Yes,Business Operations,Medium
+CUS00463,Rental Company,European Expat,18-24,10000-18000,Ajman,Luxury,4,Procurement Manager,Yes,Personal,Low
+CUS00464,Individual,Pakistani Expat,25-34,18000-25000,Sharjah,SUV,1,Fleet Manager,Yes,Rental Fleet,Medium
+CUS00465,Individual,Arab Expat,18-24,10000-18000,Abu Dhabi,Pickup,6,Self Employed,No,Personal,Low
+CUS00466,Government Entity,Indian Expat,18-24,40000-70000,Fujairah,Sedan,5,Fleet Manager,Yes,Business Operations,Low
+CUS00467,Individual,Indian Expat,18-24,18000-25000,Abu Dhabi,Luxury,7,Self Employed,No,Rental Fleet,Medium
+CUS00468,Individual,UAE National,18-24,40000-70000,Abu Dhabi,Pickup,3,Procurement Manager,No,Corporate Fleet,Medium
+CUS00469,Individual,Filipino Expat,55+,<10000,Umm Al Quwain,Sedan,3,Private Employee,No,Business Operations,Low
+CUS00470,Individual,UAE National,55+,18000-25000,Abu Dhabi,SUV,5,Tourism Operator,No,Rental Fleet,Medium
+CUS00471,Individual,Other Expat,45-54,>70000,Ajman,Pickup,4,Fleet Manager,Yes,Rental Fleet,Low
+CUS00472,Individual,Indian Expat,25-34,18000-25000,Abu Dhabi,Pickup,4,Government Employee,Yes,Corporate Fleet,Low
+CUS00473,Individual,Pakistani Expat,18-24,40000-70000,Abu Dhabi,Pickup,2,Self Employed,No,Corporate Fleet,Low
+CUS00474,Taxi / Transport Operator,European Expat,25-34,25000-40000,Dubai,Commercial,6,Private Employee,Yes,Family,Medium
+CUS00475,Individual,Arab Expat,35-44,10000-18000,Dubai,SUV,7,Business Owner,Yes,Personal,High
+CUS00476,Luxury Buyer,Other Expat,55+,<10000,Abu Dhabi,SUV,7,Self Employed,No,Business Operations,Medium
+CUS00477,Individual,Other Expat,35-44,25000-40000,Umm Al Quwain,EV,2,Tourism Operator,No,Rental Fleet,Low
+CUS00478,Corporate,Filipino Expat,45-54,40000-70000,Dubai,Sedan,1,Fleet Manager,No,Rental Fleet,High
+CUS00479,Corporate,Arab Expat,45-54,18000-25000,Abu Dhabi,SUV,6,Business Owner,Yes,Family,Medium
+CUS00480,Individual,Pakistani Expat,25-34,40000-70000,Abu Dhabi,Luxury,3,Private Employee,No,Rental Fleet,High
+CUS00481,Individual,Filipino Expat,35-44,18000-25000,Dubai,Sedan,7,Self Employed,No,Rental Fleet,Low
+CUS00482,Individual,Other Expat,18-24,>70000,Umm Al Quwain,Luxury,3,Tourism Operator,Yes,Business Operations,Medium
+CUS00483,Government Entity,European Expat,25-34,25000-40000,Dubai,Pickup,7,Business Owner,Yes,Rental Fleet,Medium
+CUS00484,Individual,Arab Expat,35-44,25000-40000,Ras Al Khaimah,Luxury,3,Government Employee,Yes,Rental Fleet,Low
+CUS00485,Individual,Filipino Expat,18-24,25000-40000,Dubai,EV,6,Government Employee,No,Corporate Fleet,Medium
+CUS00486,Individual,UAE National,45-54,<10000,Fujairah,SUV,3,Tourism Operator,Yes,Business Operations,High
+CUS00487,Individual,Pakistani Expat,35-44,18000-25000,Abu Dhabi,Commercial,6,Fleet Manager,No,Rental Fleet,Low
+CUS00488,Individual,Indian Expat,25-34,>70000,Dubai,Luxury,7,Government Employee,No,Business Operations,High
+CUS00489,Individual,Pakistani Expat,25-34,18000-25000,Fujairah,SUV,3,Procurement Manager,No,Corporate Fleet,High
+CUS00490,Individual,Other Expat,35-44,>70000,Dubai,Sedan,5,Fleet Manager,No,Rental Fleet,Low
+CUS00491,Individual,European Expat,35-44,>70000,Dubai,Pickup,6,Procurement Manager,Yes,Family,Low
+CUS00492,Individual,Filipino Expat,55+,<10000,Dubai,Commercial,1,Tourism Operator,No,Business Operations,Low
+CUS00493,Individual,Filipino Expat,35-44,10000-18000,Sharjah,SUV,2,Procurement Manager,No,Rental Fleet,High
+CUS00494,Individual,UAE National,35-44,18000-25000,Abu Dhabi,SUV,7,Self Employed,No,Business Operations,Medium
+CUS00495,Individual,Arab Expat,25-34,40000-70000,Dubai,Commercial,5,Self Employed,No,Business Operations,High
+CUS00496,Individual,Arab Expat,25-34,<10000,Dubai,Sedan,4,Government Employee,No,Rental Fleet,Medium
+CUS00497,Individual,Other Expat,25-34,18000-25000,Dubai,Sedan,3,Self Employed,Yes,Rental Fleet,Medium
+CUS00498,Individual,Arab Expat,25-34,<10000,Ajman,Pickup,5,Government Employee,Yes,Rental Fleet,High
+CUS00499,Individual,European Expat,45-54,25000-40000,Dubai,Pickup,2,Government Employee,Yes,Rental Fleet,High
+CUS00500,Individual,Other Expat,35-44,18000-25000,Ajman,EV,6,Procurement Manager,No,Rental Fleet,Low

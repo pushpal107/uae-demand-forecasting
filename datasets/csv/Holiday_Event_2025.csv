@@ -1,0 +1,10 @@
+Event_ID,Date,Event_Name,Event_Type,Emirate,Expected_Demand_Impact,Campaign_Relevance,Holiday_Duration_Days
+EVT001,45658,New Year Holiday,Public Holiday,All UAE,Medium,High,1
+EVT002,45717,Ramadan Season Start,Season,All UAE,High,Very High,29
+EVT003,45746,Eid Al Fitr,Public Holiday,All UAE,High,Very High,4
+EVT004,45814,Eid Al Adha,Public Holiday,All UAE,High,High,4
+EVT005,45839,Summer Travel Season,Season,All UAE,Low,Medium,60
+EVT006,45901,Back to School,Season,All UAE,Medium,Medium,30
+EVT007,45962,Dubai Motor Season,Auto Event,Dubai,High,High,30
+EVT008,45993,UAE National Day,Public Holiday,All UAE,High,Very High,3
+EVT009,46006,Year End Clearance,Campaign Season,All UAE,Very High,Very High,17

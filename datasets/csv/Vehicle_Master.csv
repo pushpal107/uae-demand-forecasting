@@ -1,0 +1,61 @@
+Vehicle_ID,Brand,Model,Variant,Vehicle_Type,Segment,Fuel_Type,Transmission,Seating_Capacity,Engine_CC,Launch_Year,Country_of_Origin,Target_Customer,Base_Price_AED,Dealer_Margin_%,Status
+VEH001,Toyota,Land Cruiser,VX 4.0L Standard,SUV,Premium SUV,Petrol,Automatic,7,4000,2023,Japan,Family / Luxury / Corporate,251750,8.4,Active
+VEH002,Toyota,Prado,GXR Premium,SUV,Mid Premium SUV,Petrol,Automatic,7,2700,2024,Japan,Family,170625,5.6,Active
+VEH003,Toyota,Camry,2.5L Sport,Sedan,Mid Sedan,Petrol,Automatic,5,2500,2025,Japan,Family / Corporate,110000,6.7,Active
+VEH004,Toyota,Corolla,1.8L Standard,Sedan,Compact Sedan,Petrol,Automatic,5,1800,2023,Japan,Budget / Family,79950,6.5,Active
+VEH005,Toyota,Hilux,Double Cab Premium,Pickup,Pickup,Diesel,Automatic,5,2800,2024,Japan,Construction / Fleet,152250,8.8,Active
+VEH006,Toyota,Hiace,Commuter Sport,Commercial,Van,Diesel,Automatic,14,2800,2025,Japan,Transport / Fleet,128250,8.5,Active
+VEH007,Nissan,Patrol,Platinum Standard,SUV,Premium SUV,Petrol,Automatic,7,5600,2023,Japan,Family / Luxury,277875,9.5,Active
+VEH008,Nissan,X-Trail,SV Premium,SUV,Compact SUV,Petrol,Automatic,5,2500,2024,Japan,Family,125000,5.9,Active
+VEH009,Nissan,Altima,SL Sport,Sedan,Mid Sedan,Petrol,Automatic,5,2500,2025,Japan,Corporate,107624,7.4,Active
+VEH010,Nissan,Sunny,SV Standard,Sedan,Entry Sedan,Petrol,Automatic,5,1600,2023,Japan,Budget / Rental,65100,5.6,Active
+VEH011,Mitsubishi,Pajero,Signature Premium,SUV,Mid SUV,Petrol,Automatic,7,3500,2024,Japan,Family,128250,6.5,Active
+VEH012,Mitsubishi,L200,Double Cab Sport,Pickup,Pickup,Diesel,Automatic,5,2400,2025,Japan,Construction / Fleet,102375,7.8,Active
+VEH013,Honda,Accord,EX Standard,Sedan,Mid Sedan,Petrol,Automatic,5,1500,2023,Japan,Family / Corporate,120000,5.6,Active
+VEH014,Honda,CR-V,Touring Premium,SUV,Compact SUV,Hybrid,Automatic,5,2000,2024,Japan,Family / Hybrid,158875,6.4,Active
+VEH015,Hyundai,Tucson,Smart Sport,SUV,Compact SUV,Petrol,Automatic,5,2000,2025,Korea,Family,110250,8.4,Active
+VEH016,Hyundai,Elantra,Smart Standard,Sedan,Compact Sedan,Petrol,Automatic,5,1600,2023,Korea,Budget / Family,68400,8.0,Active
+VEH017,Kia,Sportage,EX Premium,SUV,Compact SUV,Petrol,Automatic,5,2000,2024,Korea,Family,105300,6.5,Active
+VEH018,Kia,K5,GT-Line Sport,Sedan,Mid Sedan,Petrol,Automatic,5,2500,2025,Korea,Family / Corporate,98000,8.2,Active
+VEH019,Ford,Ranger,XLT Standard,Pickup,Pickup,Diesel,Automatic,5,2000,2023,USA,Commercial / Adventure,143500,9.1,Active
+VEH020,Ford,Explorer,Limited Premium,SUV,Premium SUV,Petrol,Automatic,7,2300,2024,USA,Family,194250,5.5,Active
+VEH021,Mercedes-Benz,E-Class,E300 Sport,Luxury,Luxury Sedan,Petrol,Automatic,5,2000,2025,Germany,Luxury / Executive,304000,9.1,Active
+VEH022,Mercedes-Benz,GLE,450 Standard,Luxury,Luxury SUV,Petrol,Automatic,5,3000,2023,Germany,Luxury / Family,385125,8.6,Active
+VEH023,BMW,5 Series,530i Premium,Luxury,Luxury Sedan,Petrol,Automatic,5,2000,2024,Germany,Luxury / Executive,310000,7.0,Active
+VEH024,BMW,X5,xDrive40i Sport,Luxury,Luxury SUV,Petrol,Automatic,5,3000,2025,Germany,Luxury / Family,420249,6.2,Active
+VEH025,Lexus,ES,350 Standard,Luxury,Luxury Sedan,Petrol,Automatic,5,3500,2023,Japan,Luxury / Corporate,236250,9.8,Active
+VEH026,Lexus,RX,350 Premium,Luxury,Luxury SUV,Hybrid,Automatic,5,2500,2024,Japan,Luxury / Family,270750,7.0,Active
+VEH027,Tesla,Model 3,Long Range Sport,EV,EV Sedan,Electric,Automatic,5,0,2025,USA,EV / Executive,180375,5.9,Active
+VEH028,Tesla,Model Y,Long Range Standard,EV,EV SUV,Electric,Automatic,5,0,2023,USA,EV / Family,215000,5.9,Active
+VEH029,BYD,Atto 3,Extended Range Premium,EV,EV SUV,Electric,Automatic,5,0,2024,China,EV / Budget,148625,9.3,Active
+VEH030,BYD,Seal,Premium Sport,EV,EV Sedan,Electric,Automatic,5,0,2025,China,EV / Executive,173250,8.2,Active
+VEH031,MG,ZS,Comfort Standard,SUV,Compact SUV,Petrol,Automatic,5,1500,2023,China,Budget / Family,61750,9.1,Active
+VEH032,MG,4,EV Premium,EV,EV Hatchback,Electric,Automatic,5,0,2024,China,EV / Budget,112125,8.8,Active
+VEH033,Mazda,CX-5,GT Sport,SUV,Compact SUV,Petrol,Automatic,5,2500,2025,Japan,Family,125000,7.9,Active
+VEH034,Mazda,6,Signature Standard,Sedan,Mid Sedan,Petrol,Automatic,5,2500,2023,Japan,Corporate,107624,9.9,Active
+VEH035,Chevrolet,Tahoe,LT Premium,SUV,Premium SUV,Petrol,Automatic,7,5300,2024,USA,Family / Luxury,257250,7.2,Active
+VEH036,Chevrolet,Captiva,Premier Sport,SUV,Compact SUV,Petrol,Automatic,7,1500,2025,USA,Family,84550,8.0,Active
+VEH037,GMC,Yukon,Denali Standard,SUV,Premium SUV,Petrol,Automatic,7,6200,2023,USA,Luxury / Family,326625,9.2,Active
+VEH038,Volkswagen,Tiguan,Elegance Premium,SUV,Compact SUV,Petrol,Automatic,5,2000,2024,Germany,Family,135000,8.3,Active
+VEH039,Audi,Q5,45 TFSI Sport,Luxury,Luxury SUV,Petrol,Automatic,5,2000,2025,Germany,Luxury,266500,9.4,Active
+VEH040,Audi,A6,45 TFSI Standard,Luxury,Luxury Sedan,Petrol,Automatic,5,2000,2023,Germany,Executive,288750,8.1,Active
+VEH041,Toyota,Land Cruiser,VX 4.0L Premium,SUV,Premium SUV,Petrol,Automatic,7,4000,2024,Japan,Family / Luxury / Corporate,251750,8.7,Active
+VEH042,Toyota,Prado,GXR Sport,SUV,Mid Premium SUV,Petrol,Automatic,7,2700,2025,Japan,Family,170625,5.7,Active
+VEH043,Toyota,Camry,2.5L Standard,Sedan,Mid Sedan,Petrol,Automatic,5,2500,2023,Japan,Family / Corporate,110000,6.5,Active
+VEH044,Toyota,Corolla,1.8L Premium,Sedan,Compact Sedan,Petrol,Automatic,5,1800,2024,Japan,Budget / Family,79950,6.8,Active
+VEH045,Toyota,Hilux,Double Cab Sport,Pickup,Pickup,Diesel,Automatic,5,2800,2025,Japan,Construction / Fleet,152250,5.9,Active
+VEH046,Toyota,Hiace,Commuter Standard,Commercial,Van,Diesel,Automatic,14,2800,2023,Japan,Transport / Fleet,128250,6.5,Active
+VEH047,Nissan,Patrol,Platinum Premium,SUV,Premium SUV,Petrol,Automatic,7,5600,2024,Japan,Family / Luxury,277875,6.0,Active
+VEH048,Nissan,X-Trail,SV Sport,SUV,Compact SUV,Petrol,Automatic,5,2500,2025,Japan,Family,125000,6.8,Active
+VEH049,Nissan,Altima,SL Standard,Sedan,Mid Sedan,Petrol,Automatic,5,2500,2023,Japan,Corporate,107624,8.4,Active
+VEH050,Nissan,Sunny,SV Premium,Sedan,Entry Sedan,Petrol,Automatic,5,1600,2024,Japan,Budget / Rental,65100,7.1,Active
+VEH051,Mitsubishi,Pajero,Signature Sport,SUV,Mid SUV,Petrol,Automatic,7,3500,2025,Japan,Family,128250,7.2,Active
+VEH052,Mitsubishi,L200,Double Cab Standard,Pickup,Pickup,Diesel,Automatic,5,2400,2023,Japan,Construction / Fleet,102375,6.4,Active
+VEH053,Honda,Accord,EX Premium,Sedan,Mid Sedan,Petrol,Automatic,5,1500,2024,Japan,Family / Corporate,120000,6.7,Active
+VEH054,Honda,CR-V,Touring Sport,SUV,Compact SUV,Hybrid,Automatic,5,2000,2025,Japan,Family / Hybrid,158875,9.7,Active
+VEH055,Hyundai,Tucson,Smart Standard,SUV,Compact SUV,Petrol,Automatic,5,2000,2023,Korea,Family,110250,8.4,Active
+VEH056,Hyundai,Elantra,Smart Premium,Sedan,Compact Sedan,Petrol,Automatic,5,1600,2024,Korea,Budget / Family,68400,8.2,Active
+VEH057,Kia,Sportage,EX Sport,SUV,Compact SUV,Petrol,Automatic,5,2000,2025,Korea,Family,105300,6.3,Active
+VEH058,Kia,K5,GT-Line Standard,Sedan,Mid Sedan,Petrol,Automatic,5,2500,2023,Korea,Family / Corporate,98000,8.8,Active
+VEH059,Ford,Ranger,XLT Premium,Pickup,Pickup,Diesel,Automatic,5,2000,2024,USA,Commercial / Adventure,143500,6.2,Active
+VEH060,Ford,Explorer,Limited Sport,SUV,Premium SUV,Petrol,Automatic,7,2300,2025,USA,Family,194250,7.2,Active
