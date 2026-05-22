@@ -1,6 +1,10 @@
 import pandas as pd
 import numpy as np
 
+# =========================================================
+# LOAD DATASETS
+# =========================================================
+
 sales_df = pd.read_csv(
     "datasets/csv/Sales_2025_Cleaned.csv"
 )
@@ -37,35 +41,104 @@ holiday_df = pd.read_csv(
     "datasets/csv/Holiday_Event_2025.csv"
 )
 
+# =========================================================
+# FIX EXCEL SERIAL DATES
+# =========================================================
+
+# SALES DATE
 sales_df['Date'] = pd.to_datetime(
     sales_df['Date'],
-    format='%Y-%m-%d',
+    unit='D',
+    origin='1899-12-30',
     errors='coerce'
 )
 
+# WEB DATE
 web_df['Date'] = pd.to_datetime(
     web_df['Date'],
-    format='%Y-%m-%d',
+    unit='D',
+    origin='1899-12-30',
     errors='coerce'
 )
 
+# HOLIDAY DATE
 holiday_df['Date'] = pd.to_datetime(
     holiday_df['Date'],
-    format='%Y-%m-%d',
+    unit='D',
+    origin='1899-12-30',
     errors='coerce'
 )
 
+# PROMOTION DATES
 promotions_df['Start_Date'] = pd.to_datetime(
     promotions_df['Start_Date'],
-    format='%Y-%m-%d',
+    unit='D',
+    origin='1899-12-30',
     errors='coerce'
 )
 
 promotions_df['End_Date'] = pd.to_datetime(
     promotions_df['End_Date'],
-    format='%Y-%m-%d',
+    unit='D',
+    origin='1899-12-30',
     errors='coerce'
 )
+
+# WEATHER MONTH
+weather_df['Month_Date'] = pd.to_datetime(
+    weather_df['Month'],
+    unit='D',
+    origin='1899-12-30',
+    errors='coerce'
+)
+
+weather_df['Month'] = weather_df[
+    'Month_Date'
+].dt.month
+
+# FUEL MONTH
+fuel_df['Month_Date'] = pd.to_datetime(
+    fuel_df['Month'],
+    unit='D',
+    origin='1899-12-30',
+    errors='coerce'
+)
+
+fuel_df['Month'] = fuel_df[
+    'Month_Date'
+].dt.month
+
+# =========================================================
+# CLEAN STRING COLUMNS
+# =========================================================
+
+master_clean_columns = [
+    sales_df,
+    vehicle_df,
+    customer_df,
+    dealer_df,
+    weather_df,
+    fuel_df,
+    promotions_df,
+    web_df,
+    holiday_df
+]
+
+for df in master_clean_columns:
+
+    for col in df.columns:
+
+        if df[col].dtype == 'object':
+
+            df[col] = (
+                df[col]
+                .astype(str)
+                .str.strip()
+            )
+
+# =========================================================
+# CREATE TIME FEATURES
+# =========================================================
 
 sales_df['Year'] = sales_df['Date'].dt.year
 
@@ -75,11 +148,48 @@ sales_df['Quarter'] = sales_df['Date'].dt.quarter
 
 sales_df['Weekday'] = sales_df['Date'].dt.day_name()
 
+sales_df['Day'] = sales_df['Date'].dt.day
+
+sales_df['WeekOfYear'] = sales_df['Date'].dt.isocalendar().week
+
 sales_df['Is_Weekend'] = sales_df[
     'Weekday'
 ].isin(
     ['Saturday', 'Sunday']
 ).astype(int)
+
+# =========================================================
+# STANDARDIZE EMIRATE
+# =========================================================
+
+sales_df['Emirate'] = (
+    sales_df['Emirate']
+    .str.lower()
+)
+
+weather_df['Emirate'] = (
+    weather_df['Emirate']
+    .str.lower()
+)
+
+dealer_df['Emirate'] = (
+    dealer_df['Emirate']
+    .str.lower()
+)
+
+customer_df['Emirate'] = (
+    customer_df['Emirate']
+    .str.lower()
+)
+
+web_df['Emirate'] = (
+    web_df['Emirate']
+    .str.lower()
+)
+
+# =========================================================
+# MERGE VEHICLE DATA
+# =========================================================
 
 master_df = sales_df.merge(
     vehicle_df,
@@ -89,6 +199,9 @@ master_df = sales_df.merge(
 
 print("After vehicle merge:", master_df.shape)
 
+# =========================================================
+# MERGE CUSTOMER DATA
+# =========================================================
 
 master_df = master_df.merge(
     customer_df,
@@ -99,6 +212,9 @@ master_df = master_df.merge(
 
 print("After customer merge:", master_df.shape)
 
+# =========================================================
+# MERGE DEALER DATA
+# =========================================================
 
 master_df = master_df.merge(
     dealer_df,
@@ -109,13 +225,9 @@ master_df = master_df.merge(
 
 print("After dealer merge:", master_df.shape)
 
-weather_df['Month'] = pd.to_datetime(
-    weather_df['Month']
-).dt.month
-
-fuel_df['Month'] = pd.to_datetime(
-    fuel_df['Month']
-).dt.month
+# =========================================================
+# MERGE WEATHER
+# =========================================================
 
 master_df = master_df.merge(
     weather_df,
@@ -125,6 +237,10 @@ master_df = master_df.merge(
 
 print("After weather merge:", master_df.shape)
 
+# =========================================================
+# MERGE FUEL
+# =========================================================
+
 master_df = master_df.merge(
     fuel_df,
     on='Month',
@@ -133,8 +249,11 @@ master_df = master_df.merge(
 
 print("After fuel merge:", master_df.shape)
 
-web_df['Month'] = web_df['Date'].dt.month
+# =========================================================
+# WEB AGGREGATION
+# =========================================================
 
+web_df['Month'] = web_df['Date'].dt.month
 
 web_agg = web_df.groupby(
     ['Vehicle_ID', 'Month']
@@ -142,7 +261,8 @@ web_agg = web_df.groupby(
     'Page_Views': 'sum',
     'Test_Drive_Clicks': 'sum',
     'WhatsApp_Clicks': 'sum',
-    'Avg_Time_on_Page_Sec': 'mean'
+    'Avg_Time_on_Page_Sec': 'mean',
+    'Bounce_Rate_%': 'mean'
 }).reset_index()
 
 master_df = master_df.merge(
@@ -150,6 +270,12 @@ master_df = master_df.merge(
     on=['Vehicle_ID', 'Month'],
     how='left'
 )
+
+print("After web merge:", master_df.shape)
+
+# =========================================================
+# PROMOTION FEATURE
+# =========================================================
 
 master_df['Promotion_Active'] = 0
 
@@ -166,7 +292,11 @@ for idx, promo in promotions_df.iterrows():
         condition,
         'Promotion_Active'
     ] = 1
-    
+
+# =========================================================
+# HOLIDAY FEATURE
+# =========================================================
+
 holiday_df['Holiday_Flag'] = 1
 
 master_df = master_df.merge(
@@ -181,12 +311,32 @@ master_df['Holiday_Flag'] = master_df[
     'Holiday_Flag'
 ].fillna(0)
 
+# =========================================================
+# BUSINESS FEATURES
+# =========================================================
+
 master_df['Revenue_AED'] = (
     master_df['Quantity_Sold'] *
     master_df['Selling_Price_AED']
 )
 
-# # Fill numeric columns
+master_df['Net_Revenue_AED'] = (
+    master_df['Revenue_AED'] -
+    master_df['Discount_AED']
+)
+
+master_df['Discount_Percentage'] = (
+    master_df['Discount_AED'] /
+    (
+        master_df['Selling_Price_AED'] + 1
+    )
+)
+
+# =========================================================
+# HANDLE NULLS
+# =========================================================
+
+# NUMERIC
 numeric_cols = master_df.select_dtypes(
     include=['number']
 ).columns
@@ -195,8 +345,7 @@ master_df[numeric_cols] = master_df[
     numeric_cols
 ].fillna(0)
 
-
-# Fill categorical/text columns
+# CATEGORICAL
 categorical_cols = master_df.select_dtypes(
     include=['object']
 ).columns
@@ -205,22 +354,44 @@ master_df[categorical_cols] = master_df[
     categorical_cols
 ].fillna('Unknown')
 
-
-# Fill datetime columns
+# DATETIME
 datetime_cols = master_df.select_dtypes(
     include=['datetime64[ns]']
 ).columns
 
 for col in datetime_cols:
-    master_df[col] = master_df[col].fillna(
+
+    master_df[col] = master_df[
+        col
+    ].fillna(
         pd.Timestamp('2025-01-01')
     )
-    
+
+# =========================================================
+# REMOVE DUPLICATES
+# =========================================================
+
+master_df.drop_duplicates(
+    inplace=True
+)
+
+# =========================================================
+# SORT DATA
+# =========================================================
+
+master_df = master_df.sort_values(
+    by='Date'
+)
+
+# =========================================================
+# FINAL OUTPUT
+# =========================================================
+
+print("\nFINAL DATASET SHAPE")
 print(master_df.shape)
 
+print("\nFINAL DATASET SAMPLE")
 print(master_df.head())
-
-print(master_df.columns)
 
 master_df.to_csv(
     "datasets/csv/Master_Training_Dataset.csv",
@@ -230,4 +401,3 @@ master_df.to_csv(
 print(
     "\nMASTER TRAINING DATASET CREATED SUCCESSFULLY"
 )
-

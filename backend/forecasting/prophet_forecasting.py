@@ -109,7 +109,16 @@ forecast_output = forecast[
         'weekly',
         'yearly'
     ]
-]
+].copy()
+
+# Merge actual sales values
+forecast_output = forecast_output.merge(
+    df,
+    on='ds',
+    how='left'
+)
+
+print(forecast_output.head())
 
 forecast_output.to_csv(
     "forecast_outputs/Prophet_Forecast.csv",
